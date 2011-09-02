@@ -59,3 +59,6 @@ At present, there are three main options out there.  Here's some pointers to hel
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
 * Doesn't allow Groovy configuration options to be passed to the compiler
+
+##A Special Thanks##
+While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
