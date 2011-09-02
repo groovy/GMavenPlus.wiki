@@ -9,6 +9,7 @@ At present, there are three main options out there.  Here's some pointers to hel
 * Allows Groovy configuration options to be passed to the compiler
 * Lets you specify the version of Groovy to use for actions
 * Uses standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
+* Allows Groovy configuration options to be passed to the compiler
 
 **Cons**
 
@@ -23,6 +24,7 @@ At present, there are three main options out there.  Here's some pointers to hel
 * Allows Groovy configuration options to be passed to the compiler
 * Has been around longer than GMavenPlus, and works well enough for most people
 * Uses standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
+* Allows Groovy configuration options to be passed to the compiler
 
 **Cons**
 
@@ -40,6 +42,7 @@ At present, there are three main options out there.  Here's some pointers to hel
 * Lets you specify the version of Groovy to use for actions
 * Allows Groovy configuration options to be passed to the compiler
 * Uses standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
+* Allows Groovy configuration options to be passed to the compiler
 
 **Cons**
 
