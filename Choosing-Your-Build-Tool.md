@@ -14,7 +14,7 @@ At present, there are three main options out there.  Here's some pointers to hel
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
 * Doesn't support execution of Groovy scripts within pom
-* Is not a standard compiler plugin
+* Is not a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
 
 ###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
 **Pros**
@@ -29,7 +29,7 @@ At present, there are three main options out there.  Here's some pointers to hel
 * Hasn't been updated in some time
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
-* Is not a standard compiler plugin
+* Is not a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
 
 ###[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)###
 **Pros**
@@ -44,7 +44,7 @@ At present, there are three main options out there.  Here's some pointers to hel
 **Cons**
 
 * It's young, so it's possible there's problems that haven't been discovered yet
-* Is not a standard compiler plugin
+* Is not a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
 
 ###[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)###
 **Pros**
