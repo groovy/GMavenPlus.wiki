@@ -6,41 +6,53 @@ At present, there are three main options out there.  Here's some pointers to hel
 * More configurable than the other two options (duh, it's Ant)
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
+* Allows Groovy configuration options to be passed to the compiler
+* Lets you specify the version of Groovy to use for actions
 
 **Cons**
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
 * Doesn't support execution of Groovy scripts within pom
+* Is not a standard compiler plugin
 
 ###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
 **Pros**
 
 * Tighter integration with Maven paradigm than groovyc
+* Allows Groovy configuration options to be passed to the compiler
+* Has been around longer than GMavenPlus, and works well enough for most people
 
 **Cons**
 
 * Hasn't been updated in some time
 * Doesn't allow generation of API docs without stubs
-* Doesn't let you specify version of Groovy to use for actions
+* Doesn't let you specify the version of Groovy to use for actions
+* Is not a standard compiler plugin
 
 ###[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)###
 **Pros**
 
+* Tighter integration with Maven paradigm than groovyc
 * Allows generation of API docs without stubs
 * Sourcecode is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
+* Lets you specify the version of Groovy to use for actions
+* Allows Groovy configuration options to be passed to the compiler
 
 **Cons**
 
 * It's young, so it's possible there's problems that haven't been discovered yet
+* Is not a standard compiler plugin
 
 ###[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)###
 **Pros**
 
 * Allows generation of API docs without stubs
 * Tight integration with Eclipse
+* Is a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
 
 **Cons**
 
 * Doesn't let you specify version of Groovy to use for actions
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
+* Doesn't allow Groovy configuration options to be passed to the compiler
