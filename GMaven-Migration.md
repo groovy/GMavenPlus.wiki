@@ -13,6 +13,6 @@ Below are the items I don't plan on implementating at this time.  However, if th
 
  * The ConsoleMojo
  * The ShellMojo
- * The GroovyMojo (this is unnecessary since you can compile your mojo like any other Groovy class)
+ * The GroovyMojo (this should be unnecessary since you can compile your mojo like any other Groovy class)
  * The stack trace sanitization feature (I couldn't see that this actually did anything)
  * gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed).
