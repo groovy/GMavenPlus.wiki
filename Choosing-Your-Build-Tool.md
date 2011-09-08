@@ -1,5 +1,5 @@
 ##Choosing How to Build Your Groovy Project##
-At present, there are three main options out there.  Here's some pointers to help you choose what's right for your project.
+At present, there are five main options out there.  Here's some pointers to help you choose what's right for your project.
 ###[groovyc](http://groovy.codehaus.org/The+groovyc+Ant+Task)###
 **Pros**
 
@@ -62,6 +62,14 @@ At present, there are three main options out there.  Here's some pointers to hel
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
 * Doesn't allow Groovy configuration options to be passed to the compiler
+
+###[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)###
+TODO
+
+
+###[Gradle](http://www.gradle.org/)###
+TODO
+
 
 ##A Special Thanks##
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
