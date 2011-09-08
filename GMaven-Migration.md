@@ -9,9 +9,10 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 
 **What's not in GMavenPlus that was in GMaven?**
 
-Below are the items I don't plan on implementating at this time.  However, if these features are important to anyone, I'll gladly reconsider.
+Below are the items I don't plan on implementating at this time.  However, if these features are important to anyone (or my assumptions are flawed), I'll gladly reconsider.
 
  * The ConsoleMojo
  * The ShellMojo
- * The GroovyMojo (I'm not sure if this is neccessary since you should be able to compile your Mojo like any other Groovy class)
- * The stack trace sanitization feature (I couldn't see that this actually did anything.  If I'm wrong, please let me know)
+ * The GroovyMojo (this is unnecessary since you can compile your mojo like any other Groovy class)
+ * The stack trace sanitization feature (I couldn't see that this actually did anything)
+* gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed).
