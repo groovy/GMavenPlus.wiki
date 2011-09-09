@@ -5,7 +5,7 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 
  * Uses whatever version of Groovy your project does
  * Access to the groovydoc tool (this might make stub generation unneeded for you)
- * Additional configuration options to classes in org.codehaus.groovy.tools
+ * Additional configuration options to classes in org.codehaus.groovy.tools and org.codehaus.groovy.control
 
 **What's not in GMavenPlus that was in GMaven?**
 
