@@ -4,7 +4,7 @@ At present, there are five main options out there.  Here's some pointers to help
 **Pros**
 
 * More configurable than the other two options (duh, it's Ant)
-* You can use pretty much the same setup from your Ant projects in Maven [via the AntRun plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
+* You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
 * Allows Groovy configuration options to be passed to the compiler
 * Lets you specify the version of Groovy to use for actions
@@ -14,8 +14,7 @@ At present, there are five main options out there.  Here's some pointers to help
 **Cons**
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
-* Doesn't support execution of Groovy scripts within pom
-* Is not a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
+* Doesn't support execution of Groovy scripts within pom (if you're using the [Maven AntRun Plugin](http://maven.apache.org/plugins/maven-antrun-plugin/)
 
 ###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
 **Pros**
