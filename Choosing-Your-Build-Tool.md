@@ -37,8 +37,8 @@ At present, there are five main options out there.  Here's some pointers to help
 
 * Tighter integration with Maven paradigm than groovyc
 * Allows generation of API docs without stubs
-* Sourcecode is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
-* Lets you specify the version of Groovy to use for actions
+* Source code is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
+* Lets you specify the version of Groovy to use for actions (including 1.8+)
 * Allows Groovy configuration options to be passed to the compiler
 * Uses standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
 * Allows Groovy configuration options to be passed to the compiler
