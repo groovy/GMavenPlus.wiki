@@ -7,7 +7,8 @@ These were some of my goals in creating this project:
  * Simplify the project for ease of future maintenance (fewer modules, flatter class hierarchies, fewer dependencies -- I'm a big fan of KISS)
  * Don't depend on any particular version of Groovy (so it can be as flexible as groovyc and reduce the needed maintenance)
  * Allow access to GroovyDoc tool through the plugin
- * Support for Groovy 1.8
+ * Support for Groovy 1.8+
+ * Be at least as configurable as the equivalent Ant task (still ongoing)
  * Breathe new life into an abandoned project that I feel is still very important
 
 
