@@ -19,7 +19,9 @@ I had a fundamentally different idea about how I wanted to access the Groovy cla
 
 ##What's so different?##
 
-The fundamental difference is rather than having a dependency on a hard-coded version of Groovy (you could switch between branches but not specific versions), GMavenPlus loads your project's compile time classpath into itself and uses Java's Reflection API to make the calls to Groovy that it needs.  This gives you more choice over which version of Groovy you use, and makes less work for me because I won't have to release a new version of the plugin every time a new release of Groovy comes out that I want to use.
+The fundamental difference is rather than having a dependency on a hard-coded version of Groovy (you could switch between branches but not specific versions), GMavenPlus loads your project's compile time classpath into itself and uses Java's Reflection API to make the calls to Groovy that it needs.  This gives you more choice over which version of Groovy you use, and makes less work for me because I won't have to release a new version of the plugin every time a new release of Groovy comes out that I want to use.  I know this makes the code harder to read, but I think these benefits outweigh that cost.
+
 
 ##Why not just use groovyc in the AntRun Plugin?##
+
 You could.  I don't think all there's an Ant task for the Execute mojo, but I'm sure you could find a way to make it happen.  My objection to this is that while there are some newer build tools out there that have some advantages over Maven, Maven is well-established and has a huge userbase.  Whether you love it or hate it, both Maven and Ant are here to stay and deserve first-class support.
