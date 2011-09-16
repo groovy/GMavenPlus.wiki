@@ -1,6 +1,6 @@
 Welcome to the GMavenPlus wiki!
 
-* Trying to decide if GMavenPlus is right for your project? Check out [[Choosing-Your-Build-Tool]].
-* Migrating from GMaven?  Check out [[GMaven-Migration]].
+* Trying to decide if GMavenPlus is right for your project? Check out [[Choosing Your Build Tool]].
+* Migrating from GMaven?  Check out [[GMaven Migration]].
 * For those curious, there's some background on the project in the [[About]] page.
-* [[Known-Issues]]
+* [[Known Issues]]
