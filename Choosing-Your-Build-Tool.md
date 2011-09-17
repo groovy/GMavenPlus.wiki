@@ -61,7 +61,6 @@ At present, there are five main options out there.  Here's some pointers to help
 **Pros**
 
 * Doesn't use stubs for mixed compilation
-* Allows generation of API docs without stubs
 * Tight integration with Eclipse
 
 **Cons**
