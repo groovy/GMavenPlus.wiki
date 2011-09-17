@@ -1,6 +1,9 @@
 ##Choosing How to Build Your Groovy Project##
 At present, there are five main options out there.  Here's some pointers to help you choose what's right for your project.
+
+
 ###[groovyc](http://groovy.codehaus.org/The+groovyc+Ant+Task)###
+
 **Pros**
 
 * More configurable than the other two options (duh, it's Ant)
@@ -14,7 +17,9 @@ At present, there are five main options out there.  Here's some pointers to help
 **Cons**
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
-* Doesn't support execution of Groovy scripts within pom (if you're using the [Maven AntRun Plugin](http://maven.apache.org/plugins/maven-antrun-plugin/)
+* Doesn't support execution of Groovy scripts within pom / build.xml
+* Uses stubs for mixed compilation
+
 
 ###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
 **Pros**
@@ -23,6 +28,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Allows Groovy configuration options to be passed to the compiler
 * Has been around longer than GMavenPlus, and works well enough for most people
 * Uses standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
+* Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 
 **Cons**
@@ -30,7 +36,8 @@ At present, there are five main options out there.  Here's some pointers to help
 * Hasn't been updated in some time
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
-* Is not a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
+* Uses stubs for mixed compilation
+
 
 ###[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)###
 **Pros**
@@ -40,27 +47,31 @@ At present, there are five main options out there.  Here's some pointers to help
 * Source code is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
 * Lets you specify the version of Groovy to use for actions (including 1.8+)
 * Allows Groovy configuration options to be passed to the compiler
+* Supports execution of Groovy scripts within pom
 * Uses standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
 * Allows Groovy configuration options to be passed to the compiler
 
 **Cons**
 
 * It's young, so it's possible there's problems that haven't been discovered yet
-* Is not a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
+* Uses stubs for mixed compilation
+
 
 ###[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)###
 **Pros**
 
+* Doesn't use stubs for mixed compilation
 * Allows generation of API docs without stubs
 * Tight integration with Eclipse
-* Is a [standard](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html) compiler plugin
 
 **Cons**
 
 * Doesn't let you specify version of Groovy to use for actions
 * Doesn't support API docs generation
+* Doesn't use standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)
 * Doesn't support execution of Groovy scripts within pom
 * Doesn't allow Groovy configuration options to be passed to the compiler
+
 
 ###[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)###
 TODO
