@@ -17,7 +17,6 @@ At present, there are five main options out there.  Here's some pointers to help
 **Cons**
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
-* Doesn't support execution of Groovy scripts within pom / build.xml
 * Uses stubs for mixed compilation
 
 
