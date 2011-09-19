@@ -18,6 +18,7 @@ At present, there are five main options out there.  Here's some pointers to help
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
 * Uses stubs for mixed compilation
+* If you're using the AntRun plugin on a mixed Groovy/Java project, you'll need to have javac handle you Java instead of the Maven Compiler Plugin
 
 
 ###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
