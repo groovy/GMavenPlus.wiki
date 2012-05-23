@@ -35,6 +35,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
 * Uses stubs for mixed compilation
+* Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
 ###[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)###
@@ -53,6 +54,7 @@ At present, there are five main options out there.  Here's some pointers to help
 
 * It's young, so it's possible there's problems that haven't been discovered yet
 * Uses stubs for mixed compilation
+* Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
 ###[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)###
@@ -60,6 +62,7 @@ At present, there are five main options out there.  Here's some pointers to help
 
 * Doesn't use stubs for mixed compilation
 * Tight integration with Eclipse
+* Is a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 **Cons**
 
