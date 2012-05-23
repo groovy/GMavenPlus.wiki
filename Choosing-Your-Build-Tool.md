@@ -28,7 +28,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Has been around longer than GMavenPlus, and works well enough for most people
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
-* You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any installation
+* You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
 
 **Cons**
 
