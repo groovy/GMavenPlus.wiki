@@ -67,10 +67,9 @@ At present, there are five main options out there.  Here's some pointers to help
 
 * Doesn't let you specify version of Groovy to use for actions
 * Doesn't support API docs generation
-* Doesn't use standard classes from [org.codehaus.groovy.tools](http://svn.codehaus.org/groovy/trunk/groovy/groovy-core/src/main/org/codehaus/groovy/tools/)?
 * Doesn't support execution of Groovy scripts within pom
 * Doesn't allow Groovy configuration options to be passed to the compiler
-* Cannot choose between Eclipse compiler and standard Java compiler (not sure if this matters though)
+* Cannot choose between Eclipse compiler and standard Java compiler? (not sure if this matters though)
 
 
 ###[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)###
