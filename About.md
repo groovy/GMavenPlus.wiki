@@ -29,4 +29,10 @@ You could.  I don't think all there's an Ant task for the Execute mojo, but I'm 
 
 ##Why not just use the Groovy-Eclipse Compiler Plugin for Maven?##
 
-Again, you could.  My main objections with this approach are that it forces me to use the Eclipse compiler, and it's not nearly as lightweight as I think it should be (this leads to occasional delays after a new Groovy release before I can start using it).
+Again, you could.  I lay out some pros and cons of this approach [here](https://github.com/keeganwitt/GMavenPlus/wiki/Choosing-Your-Build-Tool#groovy-eclipse-compiler-plugin-for-maven).  My main objections with this approach are
+* It forces me to use the Eclipse compiler
+* It's not nearly as lightweight as I think it should be (this leads to occasional delays after a new Groovy release before I can start using it)
+* Doesn't let me choose the version of Groovy I want to compile with
+* Doesn't support Groovy mojos (though this could be addressed if they added an option to generate stubs)
+
+I feel strongly enough about these issues that I feel the community deserves another choice.
