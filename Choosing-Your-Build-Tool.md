@@ -6,6 +6,7 @@ At present, there are five main options out there.  Here's some pointers to help
 
 **Pros**
 
+* Maintained by Groovy team
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
 * Allows Groovy configuration options to be passed to the compiler
