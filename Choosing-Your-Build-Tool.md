@@ -49,7 +49,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Supports invokedynamic
 * Allows generation of API docs without stubs
 * Source code is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
-* Lets you specify the version of Groovy to use for actions (including 1.8+)
+* Lets you specify the version of Groovy to use for actions
 * Allows Groovy configuration options to be passed to the compiler
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
