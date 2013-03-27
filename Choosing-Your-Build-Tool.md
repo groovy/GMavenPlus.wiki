@@ -1,8 +1,4 @@
-##Choosing How to Build Your Groovy Project##
-At present, there are five main options out there.  Here's some pointers to help you choose what's right for your project.
-
-
-###[groovyc](http://groovy.codehaus.org/The+groovyc+Ant+Task)###
+##[groovyc](http://groovy.codehaus.org/The+groovyc+Ant+Task)##
 
 **Pros**
 
@@ -13,6 +9,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Allows Groovy configuration options to be passed to the compiler
 * Lets you specify the version of Groovy to use for actions
 * Allows Groovy configuration options to be passed to the compiler
+* Can write build in Groovy with [Gant](http://gant.codehaus.org/)
 
 **Cons**
 
@@ -21,7 +18,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * If you're using the AntRun plugin on a mixed Groovy/Java project, you'll need to have javac handle you Java instead of the Maven Compiler Plugin
 
 
-###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
+##[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)##
 **Pros**
 
 * Supports all Groovy versions
@@ -42,7 +39,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
-###[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)###
+##[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)##
 **Pros**
 
 * Tighter integration with Maven paradigm than groovyc
@@ -62,7 +59,7 @@ At present, there are five main options out there.  Here's some pointers to help
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
-###[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)###
+##[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)##
 **Pros**
 
 * Supports invokedynamic
@@ -81,12 +78,18 @@ At present, there are five main options out there.  Here's some pointers to help
 * Doesn't support versions of Groovy older than 1.7
 
 
-###[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)###
+##[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)##
 TODO
 
 
-###[Gradle](http://www.gradle.org/)###
-TODO
+##[Gradle](http://www.gradle.org/)##
+Note: This section is incomplete
+
+**Pros**
+
+* Can write build in Groovy
+
+**Cons**
 
 
 ##A Special Thanks##
