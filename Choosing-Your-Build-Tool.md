@@ -6,7 +6,6 @@ At present, there are five main options out there.  Here's some pointers to help
 
 **Pros**
 
-* More configurable than the other two options (duh, it's Ant)
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
 * Allows Groovy configuration options to be passed to the compiler
@@ -33,6 +32,7 @@ At present, there are five main options out there.  Here's some pointers to help
 **Cons**
 
 * Hasn't been updated in some time
+* Doesn't support invokedynamic
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
 * Uses stubs for mixed compilation
@@ -43,6 +43,7 @@ At present, there are five main options out there.  Here's some pointers to help
 **Pros**
 
 * Tighter integration with Maven paradigm than groovyc
+* Supports invokedynamic
 * Allows generation of API docs without stubs
 * Source code is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
 * Lets you specify the version of Groovy to use for actions (including 1.8+)
@@ -60,6 +61,7 @@ At present, there are five main options out there.  Here's some pointers to help
 ###[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)###
 **Pros**
 
+* Supports invokedynamic
 * Doesn't use stubs for mixed compilation
 * Tight integration with Eclipse
 * Is a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
