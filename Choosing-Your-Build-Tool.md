@@ -9,6 +9,7 @@
 * Lets you specify the version of Groovy to use for actions
 * Allows Groovy configuration options to be passed to the compiler
 * Can write build in Groovy with [Gant](http://gant.codehaus.org/)
+* Supports Groovy mojos
 
 **Cons**
 
@@ -26,6 +27,7 @@
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 * You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
+* Supports Groovy mojos
 
 **Cons**
 
@@ -47,6 +49,7 @@
 * Lets you specify the version of Groovy to use for actions
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
+* Supports Groovy mojos
 
 **Cons**
 
@@ -73,6 +76,7 @@
 * Cannot choose between Eclipse compiler and standard Java compiler
 * Sometimes lags a bit behind new Groovy releases
 * Doesn't support versions of Groovy older than 1.7
+* Doesn't support Groovy mojos
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
@@ -84,6 +88,7 @@ Note: This section is incomplete
 * Supports all Groovy versions
 * Lets you specify the version of Groovy to use for actions
 * Some may like the syntax better than other options (it's a Ruby DSL)
+* Supports Groovy mojos
 
 **Cons**
 
