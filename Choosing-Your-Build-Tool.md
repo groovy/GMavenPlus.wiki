@@ -56,7 +56,7 @@
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
-##[Groovy Eclipse Compiler for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)##
+##[Groovy Eclipse Compiler Plugin for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)##
 **Pros**
 
 * Supports invokedynamic
