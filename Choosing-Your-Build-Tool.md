@@ -78,7 +78,7 @@
 * Doesn't support versions of Groovy older than 1.7
 
 
-##[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)##
+##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
 TODO
 
 
