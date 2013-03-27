@@ -6,7 +6,8 @@ At present, there are five main options out there.  Here's some pointers to help
 
 **Pros**
 
-* Maintained by Groovy team
+* Maintained by Groovy team, updated at the same time as Groovy releases
+* Available for all Groovy versions
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
 * Allows Groovy configuration options to be passed to the compiler
@@ -23,6 +24,7 @@ At present, there are five main options out there.  Here's some pointers to help
 ###[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)###
 **Pros**
 
+* Supports all Groovy versions
 * Tighter integration with Maven paradigm than groovyc
 * Allows Groovy configuration options to be passed to the compiler
 * Has been around longer than GMavenPlus, and works well enough for most people
@@ -56,6 +58,7 @@ At present, there are five main options out there.  Here's some pointers to help
 
 * It's young, so it's possible there's problems that haven't been discovered yet
 * Uses stubs for mixed compilation
+* Doesn't support versions of Groovy older than 1.5
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
@@ -73,7 +76,9 @@ At present, there are five main options out there.  Here's some pointers to help
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
 * Doesn't allow Groovy configuration options to be passed to the compiler
-* Cannot choose between Eclipse compiler and standard Java compiler? (not sure if this matters though)
+* Cannot choose between Eclipse compiler and standard Java compiler
+* Sometimes lags a bit behind new Groovy releases
+* Doesn't support versions of Groovy older than 1.7
 
 
 ###[Buildr](http://buildr.apache.org/rdoc/classes/Buildr/Groovy/Groovyc.html)###
