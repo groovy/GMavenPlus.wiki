@@ -81,6 +81,8 @@ Note: This section is incomplete
 **Pros**
 
 * Uses the Groovyc Ant task underneath, so should have good compatibility
+* Supports all Groovy versions
+* Lets you specify the version of Groovy to use for actions
 * Some may like the syntax better than other options (it's a Ruby DSL)
 
 **Cons**
