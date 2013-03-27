@@ -6,7 +6,6 @@
 * Available for all Groovy versions
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
-* Allows Groovy configuration options to be passed to the compiler
 * Lets you specify the version of Groovy to use for actions
 * Allows Groovy configuration options to be passed to the compiler
 * Can write build in Groovy with [Gant](http://gant.codehaus.org/)
@@ -23,8 +22,7 @@
 
 * Supports all Groovy versions
 * Tighter integration with Maven paradigm than groovyc
-* Allows Groovy configuration options to be passed to the compiler
-* Has been around longer than GMavenPlus, and works well enough for most people
+* Has been around longer than GMavenPlus
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 * You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
@@ -45,9 +43,8 @@
 * Tighter integration with Maven paradigm than groovyc
 * Supports invokedynamic
 * Allows generation of API docs without stubs
-* Source code is simpler than GMaven so it's easier to figure out where something is breaking if you need to 
+* Source code is smaller and simpler than GMaven
 * Lets you specify the version of Groovy to use for actions
-* Allows Groovy configuration options to be passed to the compiler
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 
@@ -79,7 +76,14 @@
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
-TODO
+Note: This section is incomplete
+
+**Pros**
+
+* Uses the Groovyc Ant task underneath, so should have good compatibility
+* Some may like the syntax better than other options (it's a Ruby DSL)
+
+**Cons**
 
 
 ##[Gradle](http://www.gradle.org/)##
