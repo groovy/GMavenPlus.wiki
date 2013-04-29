@@ -3,20 +3,20 @@
 **Pros**
 
 * Maintained by Groovy team, updated at the same time as Groovy releases
+* Supports invokedynamic
 * Available for all Groovy versions
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
 * Lets you specify the version of Groovy to use for actions
 * Allows Groovy configuration options to be passed to the compiler
 * Can write build in Groovy with [Gant](http://gant.codehaus.org/)
-* Supports Groovy mojos
 
 **Cons**
 
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
 * Uses stubs for mixed compilation
 * If you're using the AntRun plugin on a mixed Groovy/Java project, you'll need to have javac handle you Java instead of the Maven Compiler Plugin
-
+* Doesn't support Groovy mojos
 
 ##[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)##
 **Pros**
@@ -49,7 +49,7 @@
 * Lets you specify the version of Groovy to use for actions
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
-* Supports Groovy mojos
+* Supports Groovy mojos (this is still a work in progress)
 
 **Cons**
 
@@ -62,13 +62,13 @@
 ##[Groovy Eclipse Compiler Plugin for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)##
 **Pros**
 
-* Supports invokedynamic
 * Doesn't use stubs for mixed compilation
 * Tight integration with Eclipse
 * Is a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 **Cons**
 
+* Doesn't support invokedynamic
 * Doesn't let you specify version of Groovy to use for actions
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
@@ -85,6 +85,7 @@ Note: This section is incomplete
 **Pros**
 
 * Uses the Groovyc Ant task underneath, so should have good compatibility
+* Supports invokedynamic
 * Supports all Groovy versions
 * Lets you specify the version of Groovy to use for actions
 * Some may like the syntax better than other options (it's a Ruby DSL)
