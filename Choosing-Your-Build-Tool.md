@@ -80,7 +80,6 @@
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
-Note: This section is incomplete
 
 **Pros**
 
@@ -95,7 +94,6 @@ Note: This section is incomplete
 * Doesn't support Groovy mojos
 
 ##[Gradle](http://www.gradle.org/)##
-Note: This section is incomplete
 
 **Pros**
 
