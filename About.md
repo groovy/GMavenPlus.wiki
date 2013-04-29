@@ -8,7 +8,7 @@ These were some of my goals in creating this project:
  * Don't depend on any particular version of Groovy (so it can be as flexible as groovyc and reduce the needed maintenance)
  * Allow access to GroovyDoc tool through the plugin
  * Support for invokedynamic
- * Be at least as configurable as the equivalent Ant task (still ongoing)
+ * Be at least as configurable as the groovyc Ant task
  * Breathe new life into an abandoned project that I feel is still very important
 
 
