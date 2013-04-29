@@ -27,7 +27,7 @@
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 * You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
-* Supports Groovy mojos
+* Supports Groovy mojos (although you can't use versions of Groovy newer than 1.6 for this)
 
 **Cons**
 
