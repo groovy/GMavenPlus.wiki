@@ -89,20 +89,23 @@ Note: This section is incomplete
 * Supports all Groovy versions
 * Lets you specify the version of Groovy to use for actions
 * Some may like the syntax better than other options (it's a Ruby DSL)
-* Supports Groovy mojos
 
 **Cons**
 
+* Doesn't support Groovy mojos
 
 ##[Gradle](http://www.gradle.org/)##
 Note: This section is incomplete
 
 **Pros**
 
+* Uses the Groovyc Ant task underneath, so should have good compatibility
+* Supports invokedynamic
 * Can write build in Groovy
 
 **Cons**
 
+* Doesn't support Groovy mojos
 
 ##A Special Thanks##
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
