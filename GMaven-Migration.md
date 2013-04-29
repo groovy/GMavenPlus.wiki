@@ -3,7 +3,7 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 
 **What does GMavenPlus provide that GMaven doesn't?**
 
- * Uses whatever version of Groovy your project does (though at the moment must be Groovy >= 1.7.0)
+ * Uses whatever version of Groovy your project does (though at the moment must be Groovy >= 1.5.0)
  * Access to the groovydoc tool (this might make stub generation unneeded for you if you're not mixing Groovy and Java)
  * Some additional configuration options
 
