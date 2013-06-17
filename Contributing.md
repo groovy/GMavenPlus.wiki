@@ -8,4 +8,4 @@ Interfaces and OSGI modules would be preferable to decouple the plugin from part
 ## Why was this written for JDK 1.5?
 This plugin focuses on supporting newer versions of Groovy, and since Groovy 1.7, JDK 1.5 or greater is required.  At some point in the future, JDK 1.4 may be supported.
 ##Why use the project's Groovy?
-We chose not to implement a system like GMaven's providers or Groovy-Eclipse's compilers to keep the system simpler, avoid possible issues between the version the code was compiled with and the version used at runtime, and avoid the need for a new release every time a new version of Groovy comes out.
+We chose not to implement a system like GMaven's providers or Groovy-Eclipse's compilers to keep the system simpler, avoid possible issues between the version the code was compiled with and the version used at runtime, to avoid the need for a new release every time a new version of Groovy comes out, and because I'm hoping it'll cause less confusion than the providers mechanism.
