@@ -33,6 +33,7 @@ Again, you could.  I lay out some pros and cons of this approach [here](https://
 * It forces me to use the Eclipse compiler
 * It's not nearly as lightweight as I think it should be (this leads to occasional delays after a new Groovy release before I can start using it)
 * Doesn't let me choose the version of Groovy I want to compile with
-* Doesn't support Groovy mojos (though this could be addressed if they added an option to generate stubs)
+* Doesn't support Groovy mojos (though this could be addressed if they added an option to generate stubs and at the moment GMavenPlus doesn't either)
+* Doesn't yet support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
 
 I feel strongly enough about these issues that I feel the community deserves another choice.
