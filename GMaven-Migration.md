@@ -23,4 +23,4 @@ I've not personally ever run into these issues, but for those that have: Probabl
 
 **But which tool is the official one?**
 
-Technically, there never was any official (endorsed by Groovy team) plugin for Maven, but GMaven was (and still is) very popular because there were no good alternatives at the time.
+Technically, there never was any official (endorsed by Groovy team) plugin for Maven.  GMaven was (and still is) very popular because there were no good alternatives at the time.  Groovy-Eclipse compile plugin for Maven has become increasingly popular because GMaven was being worked on less and less.  The closest thing to an official tool I guess would be groovyc, since it's maintained by the Groovy team.
