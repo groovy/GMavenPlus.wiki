@@ -5,11 +5,11 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 
  * Uses whatever version of Groovy your project does (though at the moment must be Groovy >= 1.5.0)
  * Access to the groovydoc tool (this might make stub generation unneeded for you if you're not mixing Groovy and Java)
- * Some additional configuration options
+ * Some additional configuration options (including the option to use invokedynamic)
 
 **What's not in GMavenPlus that was in GMaven?**
 
-Below are the items I don't plan on implementating at this time.  However, if these features are important to anyone (or my assumptions are flawed), I'll gladly reconsider.
+Below are the items I don't plan on implementing at this time.  However, if these features are important to anyone (or my assumptions are flawed), I'll gladly reconsider.
 
  * The ConsoleMojo
  * The ShellMojo
@@ -19,7 +19,7 @@ Below are the items I don't plan on implementating at this time.  However, if th
 
 **Will GMavenPlus fix my stub generation issues?**
 
-I've not personally ever run into these issues, but for those that have: Probably not.  The method of generating stubs uses classes maintained by the Groovy project, which is also they way GMaven works.  So if you had problems with it, you'll probably have problems with this as well.  If you do encounter issues with stub generation, please drop me a note or [raise an issue](http://github.com/keeganwitt/GMavenPlus/issues).  I'd be happy to see if it is happening within GMavenPlus (in which case I'll fix it), or if it's not you can [create an issue for the Groovy team](http://jira.codehaus.org/browse/GROOVY).  Alternatively, you can use the [Groovy-Eclipse Compiler Plugin for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven), which doesn't use stubs.
+I've not personally ever run into these issues, but for those that have: Probably not.  The method of generating stubs uses classes maintained by the Groovy project, which is also the way GMaven works (except for the 1.5 provider which implements its own stub generation).  So if you had problems with it, you'll probably have problems with this as well.  If you do encounter issues with stub generation, please drop me a note or [raise an issue](http://github.com/keeganwitt/GMavenPlus/issues).  I'd be happy to see if it is happening within GMavenPlus (in which case I'll fix it), or if it's not you can [create an issue for the Groovy team](http://jira.codehaus.org/browse/GROOVY).  Alternatively, you can use the [Groovy-Eclipse Compiler Plugin for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven), which doesn't use stubs.
 
 **But which tool is the official one?**
 
