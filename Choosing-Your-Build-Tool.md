@@ -16,7 +16,7 @@
 * It's Ant, so there's more configuration and less convention than either of the Maven options (which may or may not be what you want)
 * Uses stubs for mixed compilation
 * If you're using the AntRun plugin on a mixed Groovy/Java project, you'll need to have javac handle you Java instead of the Maven Compiler Plugin
-* Doesn't support Groovy mojos
+* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 
 ##[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)##
 **Pros**
@@ -76,7 +76,7 @@
 * Cannot choose between Eclipse compiler and standard Java compiler
 * Sometimes lags a bit behind new Groovy releases
 * Doesn't support versions of Groovy older than 1.7
-* Doesn't support Groovy mojos
+* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html) 
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
@@ -91,7 +91,7 @@
 
 **Cons**
 
-* Doesn't support Groovy mojos
+* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 
 ##[Gradle](http://www.gradle.org/)##
 
@@ -103,7 +103,7 @@
 
 **Cons**
 
-* Doesn't support Groovy mojos
+* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 
 ##A Special Thanks##
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
