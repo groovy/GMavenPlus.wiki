@@ -5,7 +5,7 @@
 These were some of my goals in creating this project:
 
  * Simplify the project for ease of future maintenance (fewer modules, flatter class hierarchies, fewer dependencies -- I'm a big fan of KISS)
- * Don't depend on any particular version of Groovy (so it can be as flexible as groovyc and reduce the needed maintenance)
+ * Don't depend on any particular version of Groovy (to let me play with new Groovy versions without waiting for a new plugin release and reduce the needed maintenance)
  * Allow access to GroovyDoc tool through the plugin
  * Support for invokedynamic
  * Be at least as configurable as the groovyc Ant task
@@ -28,11 +28,10 @@ You could.  I don't think all there's an Ant task for the Execute mojo, but I'm 
 
 ##Why not just use the Groovy-Eclipse Compiler Plugin for Maven?##
 
-Again, you could.  I lay out some pros and cons of this approach [here](https://github.com/keeganwitt/GMavenPlus/wiki/Choosing-Your-Build-Tool#groovy-eclipse-compiler-plugin-for-maven).  My main objections with this approach are
+You could.  I lay out some pros and cons of this approach [here](https://github.com/keeganwitt/GMavenPlus/wiki/Choosing-Your-Build-Tool#groovy-eclipse-compiler-plugin-for-maven).  My main objections with this approach are
 * It forces me to use the Eclipse compiler
 * It's not nearly as lightweight as I think it should be (this leads to occasional delays after a new Groovy release before I can start using it)
 * Doesn't let me choose the version of Groovy I want to compile with
-* Doesn't support Groovy mojos (though this could be addressed if they added an option to generate stubs and at the moment GMavenPlus doesn't either)
 * Doesn't yet support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
 
 I feel strongly enough about these issues that I feel the community deserves another choice.
