@@ -3,7 +3,7 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 
 **What does GMavenPlus provide that GMaven doesn't?**
 
- * Uses whatever version of Groovy your project does (though at the moment must be Groovy >= 1.5.0)
+ * Uses whatever version of Groovy your project does (this was possible with GMaven, just not as straight-foward -- you needed to override the plugin dependencies)
  * Access to the groovydoc tool (this might make stub generation unneeded for you if you're not mixing Groovy and Java)
  * Some additional configuration options (including the option to use invokedynamic)
 
@@ -14,7 +14,7 @@ Below are the items I don't plan on implementing at this time.  However, if thes
  * The ConsoleMojo
  * The ShellMojo
  * The GroovyMojo (this will unnecessary once stubs include Javadocs, since you can compile your mojo like any other Groovy class)
- * The stack trace sanitization feature
+ * The stack trace sanitization feature (honestly I still don't quite understand what this did)
  * gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed).
 
 **Will GMavenPlus fix my stub generation issues?**
