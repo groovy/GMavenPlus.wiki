@@ -9,12 +9,11 @@ These were some of my goals in creating this project:
  * Allow access to GroovyDoc tool through the plugin
  * Support for invokedynamic
  * Be at least as configurable as the groovyc Ant task
- * Breathe new life into an abandoned project that I feel is still very important
 
 
 ##Why not patch GMaven?##
 
-Both projects use the same classes underneath, as does the Ant groovyc task (these classes are maintained by the Groovy project), but I have a fundamentally different idea about how I want to access the Groovy classes.  I feel the plugin should be a lightweight (almost a proxy) means of providing access to the Groovy classes and this was very different than how GMaven works.
+Both projects use the same classes underneath, as does the Ant groovyc task (these classes are maintained by the Groovy project), but I have a fundamentally different idea about how I want to access the Groovy classes.  I feel the plugin should be a lightweight (almost a proxy) means of providing access to the Groovy classes and this was very different than how GMaven works.  Plus GMaven 2 is taking a completely different direction and only supporting script execution.
 
 
 ##What's so different?##
