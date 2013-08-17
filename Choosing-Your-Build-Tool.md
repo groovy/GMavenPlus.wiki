@@ -1,4 +1,4 @@
-##[groovyc](http://groovy.codehaus.org/The+groovyc+Ant+Task)##
+##[groovyc Ant Task](http://groovy.codehaus.org/The+groovyc+Ant+Task)##
 
 **Pros**
 
@@ -17,8 +17,9 @@
 * Uses stubs for mixed compilation
 * If you're using the AntRun plugin on a mixed Groovy/Java project, you'll need to have javac handle you Java instead of the Maven Compiler Plugin
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
+* Doesn't support execution of Groovy scripts
 
-##[GMaven](http://docs.codehaus.org/display/GMAVEN/Home)##
+##[GMaven 1](http://docs.codehaus.org/display/GMAVEN/Home)##
 **Pros**
 
 * Supports all Groovy versions
@@ -37,6 +38,10 @@
 * Doesn't let you specify the version of Groovy to use for actions
 * Uses stubs for mixed compilation
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
+
+
+##[GMaven 2](http://groovy.github.io/gmaven/)##
+GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your Maven build.  As such, many of the pros/cons don't apply.
 
 
 ##[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)##
