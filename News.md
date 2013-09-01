@@ -1,3 +1,7 @@
+_2013-09-01 00:46EST_<br>
+1.0 beta 3 has been released in Codehaus Nexus.
+***
+
 _2013-08-01 00:12EST_<br>
 1.0 beta 2 has been released in Codehaus Nexus.
 ***
