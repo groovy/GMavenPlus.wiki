@@ -105,6 +105,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Uses the Groovyc Ant task underneath, so should have good compatibility
 * Supports invokedynamic
 * Can write build in Groovy
+* Seems to be increasingly popular in the Groovy community
 
 **Cons**
 
