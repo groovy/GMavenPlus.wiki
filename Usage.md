@@ -1,18 +1,14 @@
 ## Compiling your Groovy sources
 
-  The compilation goals (including those for joint compilation) for
-  ${project.name} are bound to their respective phases in the build lifecycle.
-  So to compile your sources, you need only tell maven how much of the
-  lifecycle to execute. The following will compile your sources:
+The compilation goals (including those for joint compilation) for GMavenPlus are bound to their respective phases in the build lifecycle.  So to compile your sources, you need only tell maven how much of the lifecycle to execute. The following will compile your sources:
 
 `mvn compile`
 
-  To compile your test sources, you'll do:
+To compile your test sources, you'll do:
 
 `mvn test-compile`
 
-  The above command will execute both compiler:compile and compiler:testCompile
-  since the compile phase happens a few phases before the test-compile phase.
+The above command will execute both compiler:compile and compiler:testCompile since the compile phase happens a few phases before the test-compile phase.
 
 ## Configuring GMavenPlus
 
