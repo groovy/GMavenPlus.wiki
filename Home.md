@@ -5,5 +5,6 @@ Welcome to the GMavenPlus wiki!
 * Wondering how to use GMavenPlus?  Check out the [[Usage]] page.
 * Looking for more examples of usage?  Check out the [[Examples]] page.
 * Looking for GMavenPlus [[News]]?
+* Looking for project reports?  Check out the [Maven site](http://groovy.github.com/GMavenPlus/index.html)
 * For those curious, there's some background on the project in the [[About]] page.
 * Interested in [[Contributing]]?
