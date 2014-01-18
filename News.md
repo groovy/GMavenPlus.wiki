@@ -1,4 +1,4 @@
-Starting with version 1.0 release announcements are posted to the mailing list announce@gmavenplus.codehaus.org.
+Starting with version 1.0 release announcements are also posted to the mailing list announce@gmavenplus.codehaus.org.
 
 _2014-01-17 18:39EST_<br>
 1.0 has been released in Codehaus Nexus.
