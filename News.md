@@ -1,4 +1,4 @@
-We will post release announcements are also posted to the mailing list announce@gmavenplus.codehaus.org once Codehaus gets the mailing list [working](http://jira.codehaus.org/browse/HAUS-2352).
+We will post release announcements will also posted to the mailing list announce@gmavenplus.codehaus.org once Codehaus gets the mailing list [working](http://jira.codehaus.org/browse/HAUS-2352).
 
 _2014-01-17 18:39EST_<br>
 1.0 has been released in Codehaus Nexus.
