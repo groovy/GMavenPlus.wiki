@@ -33,7 +33,7 @@
 **Cons**
 
 * Hasn't been updated in some time
-* Doesn't support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
+* Doesn't support invokedynamic
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
 * Uses stubs for mixed compilation
@@ -73,7 +73,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 
 **Cons**
 
-* Doesn't support invokedynamic
+* Doesn't support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
 * Doesn't let you specify version of Groovy to use for actions
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
