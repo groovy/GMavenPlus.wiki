@@ -33,7 +33,7 @@
 **Cons**
 
 * Hasn't been updated in some time
-* Doesn't support invokedynamic
+* Doesn't support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
 * Uses stubs for mixed compilation
