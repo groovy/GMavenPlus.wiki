@@ -19,6 +19,7 @@
 * If you're using the AntRun plugin on a mixed Groovy/Java project, you'll need to have javac handle you Java instead of the Maven Compiler Plugin
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 * Doesn't support execution of Groovy scripts
+* Doesn't support interactive shell/console on your project
 
 ##[GMaven 1](http://docs.codehaus.org/display/GMAVEN/Home)##
 **Pros**
@@ -31,6 +32,7 @@
 * Uses Groovy's compilation APIs underneath
 * You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
 * Supports Groovy mojos (although you can't use versions of Groovy newer than 1.6 for this)
+* Supports interactive shell/console on your project
 
 **Cons**
 
@@ -58,6 +60,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 * Uses Groovy's compilation APIs underneath
+* Supports interactive shell/console on your project
 
 **Cons**
 
@@ -87,6 +90,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Uses forked versions of Groovy's compilation APIs (while these do have some improvements over the standard APIs, it means no other tool compiles the same as this and in some cases what this tool will compile will differ from other tools)
 * Doesn't support versions of Groovy older than 1.7
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
+* Doesn't support interactive shell/console on your project
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
@@ -102,6 +106,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 **Cons**
 
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
+* Doesn't support interactive shell/console on your project
 
 ##[Gradle](http://www.gradle.org/)##
 
@@ -115,6 +120,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 **Cons**
 
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
+* Doesn't [support](http://issues.gradle.org/browse/GRADLE-2880) interactive shell/console on your project
 
 ##A Special Thanks##
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
