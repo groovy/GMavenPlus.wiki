@@ -58,13 +58,13 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 * Uses Groovy's compilation APIs underneath
-* Supports Groovy mojos (this is still a work in progress)
 
 **Cons**
 
 * It's young, so it's possible there's problems that haven't been discovered yet
 * Uses stubs for mixed compilation
 * Doesn't support versions of Groovy older than 1.5
+* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
@@ -86,7 +86,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Sometimes lags a bit behind new Groovy releases
 * Uses forked versions of Groovy's compilation APIs (while these do have some improvements over the standard APIs, it means no other tool compiles the same as this and in some cases what this tool will compile will differ from other tools)
 * Doesn't support versions of Groovy older than 1.7
-* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html) 
+* Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
