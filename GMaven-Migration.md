@@ -11,10 +11,8 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 
 Below are the items I don't plan on implementing at this time.  However, if these features are important to anyone (or my assumptions are flawed), I'll gladly reconsider.
 
- * The ConsoleMojo (but this is coming in 1.1)
- * The ShellMojo (but this is coming in 1.1)
  * The GroovyMojo (this is unnecessary since you can compile your mojo like any other Groovy class when you use [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html))
- * The stack trace sanitization feature (honestly I still don't quite understand what this did, open an issue if you find you need it and explain why)
+ * The stack trace sanitization feature (honestly I still don't quite understand what this did)
  * gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed).
 
 **Will GMavenPlus fix my stub generation issues?**
