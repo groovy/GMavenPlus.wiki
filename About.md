@@ -23,7 +23,7 @@ The fundamental difference is rather than having a plugin dependency choose the 
 
 ##Why not just use groovyc in the AntRun Plugin?##
 
-You could.  I don't think all there's an Ant task for the Execute mojo, but I'm sure you could find a way to make it happen.  My objection to this is that while there are some newer build tools out there that have some advantages over Maven, Maven is well-established and has a huge userbase.  Whether you love it or hate it, both Maven and Ant are here to stay and deserve first-class support.
+You [could](http://groovy.codehaus.org/Compiling+With+Maven2).  I don't think all there's an Ant task for the Execute mojo, but I'm sure you could find a way to make it happen.  My objection to this is that while there are some newer build tools out there that have some advantages over Maven, Maven is well-established and has a huge userbase.  Whether you love it or hate it, both Maven and Ant are here to stay and deserve first-class support.
 
 
 ##Why not just use the Groovy-Eclipse Compiler Plugin for Maven?##
