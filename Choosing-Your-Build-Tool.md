@@ -36,7 +36,7 @@
 
 **Cons**
 
-* Hasn't been updated in some time
+* No longer maintained
 * Doesn't support invokedynamic
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use for actions
