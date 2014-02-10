@@ -10,7 +10,7 @@ To compile Groovy code as part of the project compilation when there are no depe
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <goals>
@@ -46,7 +46,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <goals>
@@ -81,7 +81,7 @@ Alternatively, you can use GMavenPlus's customized lifecycle.  This will modify 
     <project>
       <packaging>groovy-jar</packaging>
       <properties>
-        <gmavenplusVersion>1.0-beta-3</gmavenplusVersion>
+        <gmavenplusVersion>1.0</gmavenplusVersion>
       </properties>
       <build>
         <extensions>
@@ -121,7 +121,7 @@ If using a lifecycle extension doesn't work for you for whatever reason, you can
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <goals>
@@ -207,7 +207,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <goals>
@@ -295,7 +295,7 @@ To generate Groovydoc for mixed Groovy and Java projects manually, you only need
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
           </plugin>
         </plugins>
       </build>
@@ -335,7 +335,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <phase>site</phase>
@@ -379,7 +379,7 @@ Note that if you'd like to separate script dependencies from those of your proje
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <goals>
@@ -413,7 +413,7 @@ Note that if you'd like to separate script dependencies from those of your proje
                   // the first reference is not filtered by Maven, the second reference is
                   assert "\$project.name" == "\${project.name}"
                 ]]></script>
-                <script>src/main/resources/groovyScripts/someScript.groovy</script>
+                <script>file:///${project.basedir}/src/main/resources/groovyScripts/someScript.groovy</script>
               </scripts>
             </configuration>
             <dependencies>
@@ -471,7 +471,7 @@ this, you should add something similar to the following in your `pom.xml`:
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beta-3</version>
+            <version>1.0</version>
             <executions>
               <execution>
                 <goals>
