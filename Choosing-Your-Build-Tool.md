@@ -45,7 +45,7 @@
 
 
 ##[GMaven 2](http://groovy.github.io/gmaven/)##
-GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your Maven build.  As such, many of the pros/cons don't apply.
+GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your Maven build.  As such, many of the pros/cons don't apply.  Additionally, it doesn't seem to be actively maintained.
 
 
 ##[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)##
