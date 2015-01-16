@@ -2,7 +2,7 @@ The following examples describe the various ways GMavenPlus can be used.
 
 ## Pure Groovy Compilation
 
-To compile Groovy code as part of the project compilation when there are no dependencies between Java and Groovy, you should add something similar to the following in your `pom.xml`:
+To compile Groovy code as part of the project compilation when there are no dependencies between Java and Groovy, you should add something similar to the following in your pom.xml:
 
     <project>
       <build>
@@ -10,10 +10,12 @@ To compile Groovy code as part of the project compilation when there are no depe
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.2</version>
             <executions>
               <execution>
                 <goals>
+                  <goal>addSources</goal>
+                  <goal>addTestSources</goal>
                   <goal>compile</goal>
                   <goal>testCompile</goal>
                 </goals>
@@ -27,7 +29,7 @@ To compile Groovy code as part of the project compilation when there are no depe
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>2.2.1</version>
+          <version>2.3.9</version>
         </dependency>
       </dependencies>
     </project>
@@ -46,93 +48,18 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.2</version>
             <executions>
               <execution>
                 <goals>
-                  <goal>generateStubs</goal>
-                  <goal>compile</goal>
-                  <goal>testGenerateStubs</goal>
-                  <goal>testCompile</goal>
-                </goals>
-              </execution>
-            </executions>
-          </plugin>
-          <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-compiler-plugin</artifactId>
-          </plugin>
-        </plugins>
-      </build>
-      <dependencies>
-        <dependency>
-          <groupId>org.codehaus.groovy</groupId>
-          <artifactId>groovy-all</artifactId>
-          <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.2.1</version>
-        </dependency>
-      </dependencies>
-    </project>
-
-This will modify Maven's source directories to contain both the Java sources and the Groovy Stubs (which might be useful for polyglot builds), but not the Groovy sources.
-
-Alternatively, you can use GMavenPlus's customized lifecycle.  This will modify Maven's source directories to contain both the Java sources and the Groovy sources, but not the Groovy stubs.  Note that if you do choose this option, GMavenPlus can't add the stubs back to Maven's sources.  If you need them later in the build, you'll have to use another plugin like [Build Helper](http://mojo.codehaus.org/build-helper-maven-plugin/).  Additionally, you won't need to specify any executions, as all compilation mojos are included by default.  To do this, you should add something similar to the following in your `pom.xml`:
-
-    <project>
-      <packaging>groovy-jar</packaging>
-      <properties>
-        <gmavenplusVersion>1.0</gmavenplusVersion>
-      </properties>
-      <build>
-        <extensions>
-          <extension>
-            <groupId>org.codehaus.gmavenplus</groupId>
-            <artifactId>gmavenplus-plugin</artifactId>
-            <version>${gmavenplusVersion}</version>
-          </extension>
-        </extensions>
-        <plugins>
-          <plugin>
-            <groupId>org.codehaus.gmavenplus</groupId>
-            <artifactId>gmavenplus-plugin</artifactId>
-            <version>${gmavenplusVersion}</version>
-          </plugin>
-          <plugin>
-            <groupId>org.apache.maven.plugins</groupId>
-            <artifactId>maven-compiler-plugin</artifactId>
-          </plugin>
-        </plugins>
-      </build>
-      <dependencies>
-        <dependency>
-          <groupId>org.codehaus.groovy</groupId>
-          <artifactId>groovy-all</artifactId>
-          <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.2.1</version>
-        </dependency>
-      </dependencies>
-    </project>
-
-If using a lifecycle extension doesn't work for you for whatever reason, you can still keep the Groovy sources (without the stubs) in Maven's source directories by invoking the source modifying mojos directly.  To do this, you should add something similar to the following in your `pom.xml`:
-
-    <project>
-      <build>
-        <plugins>
-          <plugin>
-            <groupId>org.codehaus.gmavenplus</groupId>
-            <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
-            <executions>
-              <execution>
-                <goals>
+                  <goal>addSources</goal>
+                  <goal>addTestSources</goal>
                   <goal>generateStubs</goal>
                   <goal>compile</goal>
                   <goal>testGenerateStubs</goal>
                   <goal>testCompile</goal>
                   <goal>removeStubs</goal>
                   <goal>removeTestStubs</goal>
-                  <goal>addSources</goal>
-                  <goal>addTestSources</goal>
                 </goals>
               </execution>
             </executions>
@@ -148,10 +75,12 @@ If using a lifecycle extension doesn't work for you for whatever reason, you can
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.2.1</version>
+          <version>2.3.9</version>
         </dependency>
       </dependencies>
     </project>
+
+This will modify Maven's source directories to contain both the Java sources and the Groovy sources, but not the Java stubs (these were removed by the removeStubs and removeTestStubs goals). If you need to keep them (for example for polyglot builds), don't call those goals until after you are are done using the stubs.
 
 To compile both the main and test Groovy and Java sources, simply execute the normal compile phase from the default lifecycle:
 
@@ -167,7 +96,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0-beata-3</version>
+            <version>1.2</version>
             <executions>
               <execution>
                 <goals>
@@ -187,8 +116,70 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
-          <version>2.2.1</version>
+          <version>2.3.9</version>
           <classifier>indy</classifier>
+        </dependency>
+      </dependencies>
+    </project>
+
+To compile both the main and test Groovy sources, simply execute the normal compile phase from the default lifecycle:
+
+`mvn compile`
+
+## Android Compilation
+
+To compile Groovy for use in Android, you need to include the Groovy jar that supports it. Everything else is the same as the normal compilation usages. To do this, you should add something similar to the following in your `pom.xml`:
+
+    <project>
+      <properties>
+        <maven.compiler.source>1.7</maven.compiler.source>
+        <maven.compiler.target>1.7</maven.compiler.target>
+      </properties>
+      <build>
+        <finalName>gmavenplus-plugin</finalName>
+        <plugins>
+          <plugin>
+            <groupId>org.codehaus.gmavenplus</groupId>
+            <artifactId>gmavenplus-plugin</artifactId>
+            <version>1.3-SNAPSHOT</version>
+     <!-- works with 1.2, but officially only supported in 1.3 -->
+            <executions>
+              <execution>
+                <goals>
+                  <goal>addSources</goal>
+                  <goal>addTestSources</goal>
+                  <goal>compile</goal>
+                  <goal>testCompile</goal>
+                </goals>
+              </execution>
+            </executions>
+          </plugin>
+          <plugin>
+            <groupId>com.jayway.maven.plugins.android.generation2</groupId>
+            <artifactId>android-maven-plugin</artifactId>
+            <version>3.8.2</version>
+            <extensions>true</extensions>
+            <configuration>
+              <sdk>
+                <platform>21</platform>
+                <!-- assumes ANDROID_HOME environment variable is set and SDK matching this version is installed there -->
+              </sdk>
+            </configuration>
+          </plugin>
+        </plugins>
+      </build>
+      <dependencies>
+        <dependency>
+          <groupId>com.google.android</groupId>
+          <artifactId>android</artifactId>
+          <version>4.1.1.4</version>
+          <scope>provided</scope>
+        </dependency>
+        <dependency>
+          <groupId>org.codehaus.groovy</groupId>
+          <artifactId>groovy</artifactId>
+          <version>2.4.0-beta-3</version>
+          <classifier>grooid</classifier>
         </dependency>
       </dependencies>
     </project>
@@ -207,7 +198,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.2</version>
             <executions>
               <execution>
                 <goals>
@@ -276,7 +267,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>2.2.1</version>
+          <version>2.3.9</version>
         </dependency>
       </dependencies>
     </project>
@@ -295,7 +286,7 @@ To generate Groovydoc for mixed Groovy and Java projects manually, you only need
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.2</version>
           </plugin>
         </plugins>
       </build>
@@ -303,8 +294,8 @@ To generate Groovydoc for mixed Groovy and Java projects manually, you only need
         <dependency>
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
-          <!-- any version of Groovy \>= 1.6.2 should work here -->
-          <version>2.2.1</version>
+          <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
+          <version>2.3.9</version>
         </dependency>
       </dependencies>
     </project>
@@ -335,7 +326,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.2</version>
             <executions>
               <execution>
                 <phase>site</phase>
@@ -355,7 +346,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.2.1</version>
+          <version>2.3.9</version>
         </dependency>
       </dependencies>
     </project>
@@ -364,14 +355,14 @@ To generate the groovydoc for the main sources, simply execute the normal site p
 
 `mvn site`
 
-Keep in mind that if you can exclude the stub generation goals from the execution if
+Keep in mind that you can exclude the stub generation goals from the execution if
+
 * You don't have any Java that Groovy classes use
-* Another execution has already generated the stubs (pretty typical in site lifecycle)
-* You are using ${project.name}'s customized lifecycle
+* Another execution has already generated the stubs (typical in site lifecycle)
 
 ## Execute Scripts
 
-Note that if you'd like to separate script dependencies from those of your project, you can use Groovy's [@Grab](http://groovy.codehaus.org/Grape) annotations, but you will need a compile dependency on Ivy.  Any plugin dependencies and any project test dependencies are also available for use in your scripts (remember that test scope also includes compile scope).  This example demonstrates all three ways of including dependencies.  Note that Maven will try to filter dollar curly references, so you'll need to either make sure the names don't collide or use the dollar without the curly if you don't want that to happen.  Note that you can also add your own properties to use in the script (that can be set from the POM's properties or the command line.  To execute Groovy scripts in build, add something similar to the following in your `pom.xml`:
+Note that if you'd like to separate script dependencies from those of your project, you can use Groovy's [@Grab](http://groovy.codehaus.org/Grape) annotation instead of making them plugin dependencies if you prefer.  Any plugin dependencies and any project test dependencies are also available for use in your scripts (remember that test scope also includes compile scope).  This example demonstrates all three ways of including dependencies.  Note that Maven will try to filter dollar curly references, so you'll need to either make sure the names don't collide or use the dollar without the curly if you don't want that to happen.  Note that you can also add your own properties to use in the script (that can be set from the POM's properties or the command line.  To execute Groovy scripts in build, add something similar to the following in your `pom.xml`:
 
     <project>
       <build>
@@ -379,7 +370,7 @@ Note that if you'd like to separate script dependencies from those of your proje
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.2</version>
             <executions>
               <execution>
                 <goals>
@@ -397,21 +388,21 @@ Note that if you'd like to separate script dependencies from those of your proje
               <scripts>
                 <script><![CDATA[
                   @Grapes([
-                      @Grab(group='commons-lang', module='commons-lang', version='2.6')
+                    @Grab(group='org.apache.commons', module='commons-lang3', version='3.3.2')
                   ])
-                  import org.apache.commons.lang.SystemUtils
-                  import org.slf4j.Logger
-                  import org.slf4j.LoggerFactory
-                  Logger logger = LoggerFactory.getLogger("chapters.introduction.HelloWorld1")
-                  logger.debug("This session's goals are {}.", session.goals)
-                  logger.debug("The settings are {}.", settings)
-                  logger.debug("The plugin artifacts are {}.", pluginArtifacts)
-                  logger.debug("The local repository is {}.", localRepository)
-                  logger.debug("The reactor projects are {}.", reactorProjects)
-                  logger.debug("someProp is {}.", someProp)
-                  logger.debug("Using Java {}.", SystemUtils.JAVA_VERSION)
+                  import org.apache.commons.lang3.SystemUtils
+                  log.debug("The settings are " + session.settings)
+                  log.debug("This session's goals are " + session.goals)
+                  log.debug("The local repository is " + session.localRepository)
+                  log.debug("The reactor projects are " + session.sortedProjects)
+                  log.debug("The plugin artifacts are " + pluginArtifacts)
+                  log.debug("The mojo execution is " + mojoExecution)
+                  log.debug("The plugin descriptor is " + mojoExecution.mojoDescriptor)
+                  log.debug("someProp is " + someProp)
+                  log.debug("Using Java " + SystemUtils.JAVA_VERSION)
+                  assert ant.project.baseDir == project.basedir
                   // the first reference is not filtered by Maven, the second reference is
-                  assert "\$project.name" == "\${project.name}"
+                  assert "$project.name" == "${project.name}"
                 ]]></script>
                 <script>file:///${project.basedir}/src/main/resources/groovyScripts/someScript.groovy</script>
               </scripts>
@@ -421,13 +412,8 @@ Note that if you'd like to separate script dependencies from those of your proje
                 <groupId>org.codehaus.groovy</groupId>
                 <artifactId>groovy-all</artifactId>
                 <!-- any version of Groovy \>= 1.5.0 should work here -->
-                <version>2.2.1</version>
-              </dependency>
-              <dependency>
-                <!-- this is only needed because the script uses it -->
-                <groupId>org.apache.ivy</groupId>
-                <artifactId>ivy</artifactId>
-                <version>2.2.0</version>
+                <version>2.3.9</version>
+                <scope>runtime</scope>
               </dependency>
             </dependencies>
           </plugin>
@@ -435,11 +421,10 @@ Note that if you'd like to separate script dependencies from those of your proje
       </build>
       <dependencies>
         <dependency>
-          <!-- this is only needed because the script uses it -->
+          <!-- this is here for both the script and the project to use -->
           <groupId>ch.qos.logback</groupId>
           <artifactId>logback-classic</artifactId>
           <version>1.0.13</version>
-          <scope>compile</scope>
         </dependency>
       </dependencies>
     </project>
@@ -454,16 +439,9 @@ To make this easy to invoke (like above), you may want to add the plugin group t
       <pluginGroup>org.codehaus.gmavenplus</pluginGroup>
     <pluginGroups>
 
-## Working with Older Groovy Versions
+## Groovy Console
 
-If the mojo you're trying to run doesn't support the version of Groovy you use
-at runtime (or any other reason you want to use a different version of Groovy
-for compilation), you can override the version used by the plugin to use a
-version that the mojo does support.  This is not the recommended solution
-(since there might be runtime API incompatibilities and in some cases it
-won't even compile).  It's better to just upgrade your Groovy version.
-However, if this isn't possible, simply add a dependency to the plugin. To do
-this, you should add something similar to the following in your `pom.xml`:
+If you're already using GMavenPlus in your project, no additional configuration is needed. If you're not already using GMavenPlus in your project but want to be able to use the console, you'll need to define the version of GMavenPlus and Groovy. To do this, you should add something similar to the following in your `pom.xml`:
 
     <project>
       <build>
@@ -471,30 +449,61 @@ this, you should add something similar to the following in your `pom.xml`:
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
-            <executions>
-              <execution>
-                <goals>
-                  <!-- your goals here -->
-                </goals>
-              </execution>
-            </executions>
+            <version>1.2</version>
             <dependencies>
               <dependency>
                 <groupId>org.codehaus.groovy</groupId>
                 <artifactId>groovy-all</artifactId>
-                <!-- it's probably safest to use a version that's as close to the runtime version as possible, while still being compatible with the mojo -->
-                <version>${someMojoCompatibleGroovyVersion}</version>
+                <!-- any version of Groovy \>= 1.5.0 should work here -->
+                <version>2.3.9</version>
+                <scope>runtime</scope>
               </dependency>
             </dependencies>
           </plugin>
         </plugins>
       </build>
-      <dependencies>
-        <dependency>
-          <groupId>org.codehaus.groovy</groupId>
-          <artifactId>groovy-all</artifactId>
-          <version>${someOldGroovyVersion}</version>
-        </dependency>
-      </dependencies>
     </project>
+
+To launch a Groovy console bound to the current project, simply execute GMavenPlus's console goal:
+
+`mvn gplus:console`
+
+Or you can start a console without having GMavenPlus in your project, as long as you have a dependency on Groovy in your project by running the complete path to the goal:
+
+`mvn org.codehaus.gmavenplus:gmavenplus-plugin:1.2:console`
+
+## Groovy Shell
+
+If want to be able to use the shell, you'll need to define the version of GMavenPlus, Groovy, and JLine. To do this, you should add something similar to the following in your `pom.xml`:
+
+    <project>
+      <build>
+        <plugins>
+          <plugin>
+            <groupId>org.codehaus.gmavenplus</groupId>
+            <artifactId>gmavenplus-plugin</artifactId>
+            <version>1.2</version>
+            <dependencies>
+              <dependency>
+                <groupId>org.codehaus.groovy</groupId>
+                <artifactId>groovy-all</artifactId>
+                <!-- any version of Groovy \>= 1.5.0 should work here -->
+                <version>2.3.9</version>
+                <scope>runtime</scope>
+              </dependency>
+              <!-- if you are using a version of Groovy \< 2.2.0-beta-1, you'll need to uncomment below -->
+              <!--<dependency>-->
+                <!--<groupId>jline</groupId>-->
+                <!--<artifactId>jline</artifactId>-->
+                <!--<version>1.0</version>-->
+                <!--<scope>runtime</scope>-->
+              <!--</dependency>-->
+            </dependencies>
+          </plugin>
+        </plugins>
+      </build>
+    </project>
+
+To launch a Groovy console bound to the current project, simply execute GMavenPlus's shell goal:
+
+`mvn gplus:shell`
