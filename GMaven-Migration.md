@@ -12,7 +12,7 @@ A special welcome to you!  I hope you find that this plugin meets your needs.  H
 Below are the items I don't plan on implementing at this time.  However, if these features are important to anyone (or my assumptions are flawed), I'll gladly reconsider.
 
  * The GroovyMojo (this is unnecessary since you can compile your mojo like any other Groovy class when you use [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html))
- * The stack trace sanitization feature (honestly I still don't quite understand what this did)
+ * The stack trace sanitization feature (this should be configurable with Groovy's debug property instead)
  * gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed).
 
 **Will GMavenPlus fix my stub generation issues?**
@@ -21,4 +21,4 @@ I've not personally ever run into these issues, but for those that have: Probabl
 
 **But which tool is the official one?**
 
-Technically, there never was any official (endorsed by Groovy team) plugin for Maven.  GMaven was (and still is) very popular because there were no good alternatives at the time.  Groovy-Eclipse compile plugin for Maven has become increasingly popular because GMaven was being worked on less and less.  The closest thing to an official tool I guess would be groovyc, since it's maintained by the Groovy team.
+Technically, there never was any official (endorsed by Groovy team) plugin for Maven.  GMaven was (and still is) very popular because there were no good alternatives at the time.  Groovy-Eclipse compile plugin for Maven has become increasingly popular because GMaven was being worked on less and less.  The closest thing to an official tool I guess would be groovyc, since it's maintained by the Groovy team.  However, it's also worth noting that Groovy itself is built with Gradle.
