@@ -1,3 +1,5 @@
+The goal of this page is to help a developer understand the differences between build tools, as it applies to Groovy integration.  It is meant to be unbiased, not an "us vs them" marketing page.  Feel free to correct any errors.
+
 ##[groovyc Ant Task](http://groovy.codehaus.org/The+groovyc+Ant+Task)##
 
 **Pros**
@@ -7,7 +9,7 @@
 * Available for all Groovy versions
 * You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
 * Allows generation of API docs without stubs
-* Lets you specify the version of Groovy to use for actions
+* Lets you specify the version of Groovy to use
 * Allows Groovy configuration options to be passed to the compiler
 * Uses Groovy's compilation APIs underneath
 * Can write build in Groovy with [Gant](http://gant.codehaus.org/)
@@ -29,7 +31,7 @@
 * Has been around longer than GMavenPlus
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
-* Uses Groovy's compilation APIs underneath
+* Uses Groovy's compilation APIs underneath (with the exception of stub generation,which was forked to preserve the Javadoc for use with Maven mojos)
 * You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
 * Supports Groovy mojos (although you can't use versions of Groovy newer than 1.6 for this)
 * Supports interactive shell/console on your project
@@ -39,13 +41,13 @@
 * No longer maintained
 * Doesn't support invokedynamic
 * Doesn't allow generation of API docs without stubs
-* Doesn't let you specify the version of Groovy to use for actions
+* Doesn't let you specify the version of Groovy to use
 * Uses stubs for mixed compilation
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
 ##[GMaven 2](http://groovy.github.io/gmaven/)##
-GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your Maven build.  As such, many of the pros/cons don't apply.  Additionally, it doesn't seem to be actively maintained.
+GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your Maven build.  As such, many of the pros/cons don't apply.  Additionally, it doesn't seem to be actively maintained and has never had a public release.
 
 
 ##[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)##
@@ -56,7 +58,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Supports invokedynamic
 * Allows generation of API docs without stubs
 * Source code is smaller and simpler than GMaven
-* Lets you specify the version of Groovy to use for actions
+* Lets you specify the version of Groovy to use
 * Supports execution of Groovy scripts within pom
 * Allows Groovy configuration options to be passed to the compiler
 * Uses Groovy's compilation APIs underneath
@@ -64,7 +66,6 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 
 **Cons**
 
-* It's young, so it's possible there's problems that haven't been discovered yet
 * Uses stubs for mixed compilation
 * Doesn't support versions of Groovy older than 1.5
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
@@ -81,13 +82,13 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 **Cons**
 
 * Doesn't support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
-* Doesn't let you specify version of Groovy to use for actions
+* Doesn't let you specify version of Groovy to use
 * Doesn't support API docs generation
 * Doesn't support execution of Groovy scripts within pom
 * Doesn't allow Groovy configuration options to be passed to the compiler (because it's a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html))
 * Cannot choose between Eclipse compiler and standard Java compiler
 * Sometimes lags a bit behind new Groovy releases
-* Uses forked versions of Groovy's compilation APIs (while these do have some improvements over the standard APIs, it means no other tool compiles the same as this and in some cases what this tool will compile will differ from other tools)
+* Uses forked versions of Groovy's compilation APIs (while these do have some improvements over the standard APIs, it also means no other tool compiles exactly the same as Groovy-Eclipse and occasionally results differ from other tools)
 * Doesn't support versions of Groovy older than 1.7
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 * Doesn't support interactive shell/console on your project
@@ -100,7 +101,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Uses the Groovyc Ant task underneath, so should have good compatibility
 * Supports invokedynamic
 * Supports all Groovy versions
-* Lets you specify the version of Groovy to use for actions
+* Lets you specify the version of Groovy to use
 * Some may like the syntax better than other options (it's a Ruby DSL)
 
 **Cons**
@@ -120,7 +121,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 **Cons**
 
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
-* Doesn't [support](http://issues.gradle.org/browse/GRADLE-2880) interactive shell/console on your project
+* No built-in support for interactive shell/console on your project (but you define your own task for this as mentioned in [GRADLE-2880](http://issues.gradle.org/browse/GRADLE-2880))
 
 ##A Special Thanks##
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
