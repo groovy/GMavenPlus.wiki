@@ -18,7 +18,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.0</version>
+            <version>1.3</version>
             <executions>
               <execution>
                 <goals>
@@ -60,7 +60,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.3.7</version>
+          <version>2.4.0</version>
         </dependency>
       </dependencies>
     </project>
