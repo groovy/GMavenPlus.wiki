@@ -43,6 +43,8 @@ The above command will execute both compiler:compile and compiler:testCompile si
                  otherwise both the Groovy sources and Java stub sources will get included in your jar -->
             <groupId>org.apache.maven.plugins</groupId>
             <artifactId>maven-source-plugin</artifactId>
+            <!-- source plugin \> = 2.1 is required to use the no-fork goals -->
+            <version>2.4</version>
             <executions>
               <execution>
                 <id>attach-sources</id>
