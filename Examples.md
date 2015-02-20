@@ -29,7 +29,7 @@ To compile Groovy code as part of the project compilation when there are no depe
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>2.3.9</version>
+          <version>2.4.1</version>
         </dependency>
       </dependencies>
     </project>
@@ -75,7 +75,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.3.9</version>
+          <version>2.4.1</version>
         </dependency>
       </dependencies>
     </project>
@@ -116,7 +116,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
-          <version>2.3.9</version>
+          <version>2.4.1</version>
           <classifier>indy</classifier>
         </dependency>
       </dependencies>
@@ -178,7 +178,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
         <dependency>
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy</artifactId>
-          <version>2.4.0-beta-3</version>
+          <version>2.4.1</version>
           <classifier>grooid</classifier>
         </dependency>
       </dependencies>
@@ -267,7 +267,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>2.3.9</version>
+          <version>2.4.1</version>
         </dependency>
       </dependencies>
     </project>
@@ -295,7 +295,7 @@ To generate Groovydoc for mixed Groovy and Java projects manually, you only need
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
-          <version>2.3.9</version>
+          <version>2.4.1</version>
         </dependency>
       </dependencies>
     </project>
@@ -346,7 +346,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.3.9</version>
+          <version>2.4.1</version>
         </dependency>
       </dependencies>
     </project>
@@ -412,7 +412,7 @@ Note that if you'd like to separate script dependencies from those of your proje
                 <groupId>org.codehaus.groovy</groupId>
                 <artifactId>groovy-all</artifactId>
                 <!-- any version of Groovy \>= 1.5.0 should work here -->
-                <version>2.3.9</version>
+                <version>2.4.1</version>
                 <scope>runtime</scope>
               </dependency>
             </dependencies>
@@ -455,7 +455,7 @@ If you're already using GMavenPlus in your project, no additional configuration 
                 <groupId>org.codehaus.groovy</groupId>
                 <artifactId>groovy-all</artifactId>
                 <!-- any version of Groovy \>= 1.5.0 should work here -->
-                <version>2.3.9</version>
+                <version>2.4.1</version>
                 <scope>runtime</scope>
               </dependency>
             </dependencies>
@@ -488,7 +488,7 @@ If want to be able to use the shell, you'll need to define the version of GMaven
                 <groupId>org.codehaus.groovy</groupId>
                 <artifactId>groovy-all</artifactId>
                 <!-- any version of Groovy \>= 1.5.0 should work here -->
-                <version>2.3.9</version>
+                <version>2.4.1</version>
                 <scope>runtime</scope>
               </dependency>
               <!-- if you are using a version of Groovy \< 2.2.0-beta-1, you'll need to uncomment below -->
