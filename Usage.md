@@ -62,7 +62,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.8.2 should work here -->
-          <version>2.4.0</version>
+          <version>2.4.1</version>
         </dependency>
       </dependencies>
     </project>
