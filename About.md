@@ -33,5 +33,6 @@ You could.  I lay out some pros and cons of this approach [here](https://github.
 * It's not nearly as lightweight as I think it should be (this leads to occasional delays after a new Groovy release before I can start using it)
 * Doesn't let me choose the version of Groovy I want to compile with
 * Doesn't yet support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
+* Because it uses forked versions of Groovy's classes, it can result in different behavior than groovyc or Gradle
 
 I felt strongly enough about the issues with alternative solutions that I felt the community deserved another choice.
