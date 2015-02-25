@@ -26,7 +26,6 @@ The goal of this page is to help a developer understand the differences between 
 ##[GMaven 1](http://docs.codehaus.org/display/GMAVEN/Home)##
 **Pros**
 
-* Supports all Groovy versions
 * Tighter integration with Maven paradigm than groovyc
 * Has been around longer than GMavenPlus
 * Supports execution of Groovy scripts within pom
@@ -39,6 +38,7 @@ The goal of this page is to help a developer understand the differences between 
 **Cons**
 
 * No longer maintained
+* Doesn't support Groovy versions newer than 2.0.x
 * Doesn't support invokedynamic
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use
