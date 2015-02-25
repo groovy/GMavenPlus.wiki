@@ -66,3 +66,20 @@ The above command will execute both compiler:compile and compiler:testCompile si
         </dependency>
       </dependencies>
     </project>
+
+##Why do I need so many goals?##
+
+Because we need to mix Groovy and Java lifecycles together.  The only other way to do this is a with a custom lifecycle.  This seemed inappropriate since you have to introduce a new type (which both GMaven and GMavenPlus did at one time as groovy-jar).  But what if you are mixing Groovy, Java, and another language (maybe Scala)?  We'd have to define types for all the combinations.  It also seemed inappropriate that consumers of your artifact should be aware of the fact it was written in another language.
+
+Here's how those goals map to the sequence of actions GMavenPlus takes
+
+1. Add the Groovy source sources to Maven's main sources (because `addSources` was requested).  This is useful for when you want to make a source jar.  If you have no main Groovy code, you can omit this.
+1. Add the Groovy test sources to Maven's test sources (`addTestSources` was requested).  This is useful for when you want to make a test source jar.  If you have no test Groovy code, you can omit this.
+1. Generate Java stubs for main Groovy code (because `testGenerateStubs` was requested).  These are then added to Maven's main sources for the Compiler plugin to use so Java can compile against them.  If you have no main Groovy code or are not mixing Groovy with Java or creating Groovydoc, you can omit this.
+1. > At this point in the execution, the Compiler plugin will compile the main Java code (including the generated main Java stubs if applicable).
+1. Compile the main Groovy code (because `compile` was requested).  If you have no main Groovy code, you can omit this.
+1. Remove the main stubs from Maven's main sources (because `removeStubs` was requested).  This can be done because stubs are only needed until Java is compiled.  If you don't run this step, the stubs will be included in the main source jar (if created).  If you didn't request `generateStubs`, you can omit this.
+1. Generate Java stubs for test Groovy code (because `generateTestStubs` was requested).  These are then added to Maven's test sources for the Compiler plugin to use so Java can compile against them.  If you have no test Groovy code or are not mixing Groovy with Java or creating Groovydoc, you can omit this.
+1. > At this point in the execution, the Compiler plugin will compile the test Java code (including the generated test Java stubs if applicable).
+1. Compile the test Groovy code (because `testCompile` was requested).  If you have no test Groovy code, you can omit this.
+1. Remove the test stubs from Maven's test sources (because `removeTestStubs` was requested).  This can be done because stubs are only needed until Java is compiled.  If you don't run this step, the stubs will be included in the test source jar (if created).  If you didn't request `generateTestStubs`, you can omit this.
