@@ -1,2 +1,2 @@
 * Anything requiring stubs (joint compilation or Groovydoc) doesn't work with Groovy versions older than 1.8.2 and 1.9-beta-1 and 1.9-beta-2.
-* Because Groovy erroneously introduced an Ant dependency, Groovydoc doesn't work with Groovy Groovy 1.5.8 and 1.6-RC-1.
+* Because Groovy erroneously introduced an Ant dependency, Groovydoc doesn't work with Groovy 1.5.8 and 1.6-RC-1.
