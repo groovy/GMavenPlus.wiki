@@ -18,7 +18,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.4</version>
+            <version>1.5</version>
             <executions>
               <execution>
                 <goals>
