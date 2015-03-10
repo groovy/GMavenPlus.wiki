@@ -10,7 +10,7 @@ Welcome to the GMavenPlus wiki!
 ## More Links
 * Trying to decide if GMavenPlus is right for your project? Check out [[Choosing Your Build Tool]].
 * Migrating from GMaven?  Check out [[GMaven Migration]].
-* Think you found a bug?  open an [issue](https://github.com/groovy/GMavenPlus/issues) and we'll look into it.
+* Think you found a bug?  Ask about it on our [mailing list](https://groups.google.com/d/forum/gmavenplus) or open an [issue](https://github.com/groovy/GMavenPlus/issues) and we'll look into it.
 * Looking for project reports?  Check out the [Maven site](http://groovy.github.com/GMavenPlus/index.html).
 * For those curious, there's some background on the project in the [[About]] page.
 * Interested in [[Contributing]]?
