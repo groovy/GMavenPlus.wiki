@@ -1,5 +1,16 @@
 The following examples describe the various ways GMavenPlus can be used.
 
+* [Pure Groovy Compilation](#pure-groovy-compilation)
+* [Joint Compilation](#joint-compilation)
+* [InvokeDynamic Compilation](#invokedynamic-compilation)
+* [Android Compilation](#android-compilation)
+* [Additional Sources](#additional-sources)
+* [GroovyDoc](#groovydoc)
+* [Add GroovyDoc to Site](#add-groovydoc-to-site)
+* [Execute Scripts](#execute-scripts)
+* [Groovy Console](#groovy-console)
+* [Groovy Shell](#groovy-shell)
+
 ## Pure Groovy Compilation
 
 To compile Groovy code as part of the project compilation when there are no dependencies between Java and Groovy, you should add something similar to the following in your pom.xml:
