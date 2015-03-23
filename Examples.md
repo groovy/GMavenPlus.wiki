@@ -141,8 +141,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
           <plugin>
             <groupId>org.codehaus.gmavenplus</groupId>
             <artifactId>gmavenplus-plugin</artifactId>
-            <version>1.3-SNAPSHOT</version>
-     <!-- works with 1.2, but officially only supported in 1.3 -->
+            <version>1.5</version>
             <executions>
               <execution>
                 <goals>
@@ -161,6 +160,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
             <extensions>true</extensions>
             <configuration>
               <sdk>
+                <!--- a list of version codes is available here: https://developer.android.com/reference/android/os/Build.VERSION_CODES.html -->
                 <platform>21</platform>
                 <!-- assumes ANDROID_HOME environment variable is set and SDK matching this version is installed there -->
               </sdk>
