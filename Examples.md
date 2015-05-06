@@ -376,6 +376,9 @@ Keep in mind that you can exclude the stub generation goals from the execution i
 Note that if you'd like to separate script dependencies from those of your project, you can use Groovy's [@Grab](http://groovy.codehaus.org/Grape) annotation instead of making them plugin dependencies if you prefer.  Any plugin dependencies and any project test dependencies are also available for use in your scripts (remember that test scope also includes compile scope).  This example demonstrates all three ways of including dependencies.  Note that Maven will try to filter dollar curly references, so you'll need to either make sure the names don't collide or use the dollar without the curly if you don't want that to happen.  Note that you can also add your own properties to use in the script (that can be set from the POM's properties or the command line.  To execute Groovy scripts in build, add something similar to the following in your `pom.xml`:
 
     <project>
+      <properties>
+        <projectProp>yetAnotherValue</projectProp>
+      </properties>
       <build>
         <plugins>
           <plugin>
@@ -410,6 +413,7 @@ Note that if you'd like to separate script dependencies from those of your proje
                   log.debug("The mojo execution is " + mojoExecution)
                   log.debug("The plugin descriptor is " + mojoExecution.mojoDescriptor)
                   log.debug("someProp is " + someProp)
+                  log.debug("projectProp is " + project.properties['projectProp'])
                   log.debug("Using Java " + SystemUtils.JAVA_VERSION)
                   assert ant.project.baseDir == project.basedir
                   // the first reference is not filtered by Maven, the second reference is
