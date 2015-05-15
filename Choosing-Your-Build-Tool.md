@@ -14,6 +14,7 @@ The goal of this page is to help a developer understand the differences between 
 * Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Uses Groovy's compilation APIs underneath
 * Can write build in Groovy with [Gant](http://gant.codehaus.org/)
+* Supports Groovydoc generation (by groovdoc task)
 
 **Cons**
 
@@ -66,6 +67,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Uses Groovy's compilation APIs underneath
 * Supports interactive shell/console on your project
+* Supports Groovydoc generation
 
 **Cons**
 
@@ -96,6 +98,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Doesn't support versions of Groovy older than 1.7
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 * Doesn't support interactive shell/console on your project
+* Doesn't support Groovydoc generation
 
 
 ##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
@@ -103,11 +106,12 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 **Pros**
 
 * Uses the Groovyc Ant task underneath, so should have good compatibility
-* Supports invokedynamic
-* Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
+* Supports invokedynamic (presumably, since uses Ant underneath)
+* Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers) (presumably, since uses Ant underneath)
 * Supports all Groovy versions
 * Lets you specify the version of Groovy to use
 * Some may like the syntax better than other options (it's a Ruby DSL)
+* Supports Groovydoc generation (presumably, since uses Ant underneath)
 
 **Cons**
 
@@ -122,7 +126,8 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Supports invokedynamic
 * Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Can write build in Groovy
-* Seems to be increasingly popular in the Groovy community
+* Increasingly popular in the Groovy community (Groovy itself is built with Gradle)
+* Supports Groovydoc generation
 
 **Cons**
 
