@@ -10,6 +10,7 @@ The following examples describe the various ways GMavenPlus can be used.
 * [Execute Scripts](#execute-scripts)
 * [Groovy Console](#groovy-console)
 * [Groovy Shell](#groovy-shell)
+* [Groovy Maven Plugins](#groovy-maven-plugins)
 
 ## Pure Groovy Compilation
 
@@ -543,3 +544,7 @@ If want to be able to use the shell, you'll need to define the version of GMaven
 To launch a Groovy console bound to the current project, simply execute GMavenPlus's shell goal:
 
 `mvn gplus:shell`
+
+## Groovy Maven Plugins
+
+An example of how to use GMavenPlus to create Maven plugins in Groovy can be seen in GMavenPlus's own integration test of that functionality [here](https://github.com/groovy/GMavenPlus/tree/master/src/it/mavenPlugin).
