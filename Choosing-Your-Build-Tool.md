@@ -11,6 +11,7 @@ The goal of this page is to help a developer understand the differences between 
 * Allows generation of API docs without stubs
 * Lets you specify the version of Groovy to use
 * Allows Groovy configuration options to be passed to the compiler
+* Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Uses Groovy's compilation APIs underneath
 * Can write build in Groovy with [Gant](http://gant.codehaus.org/)
 
