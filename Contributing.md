@@ -1,5 +1,5 @@
 #How can contribute?#
-We always welcome patches and bug reports.  If you don't want to dig into the code, we can always use more testers.  Regular patchers may be given full dev access.
+We always welcome patches and bug reports.  If you don't want to dig into the code, we can always use more testers.  Regular patchers may be given full dev access.  We use [Travis](https://travis-ci.org/groovy/GMavenPlus) as our CI tool.
 
 #Design Decisions#
 This is to help contributors understand why we made some of the choices we made when designing GMavenPlus.
