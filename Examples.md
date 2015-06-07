@@ -148,6 +148,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
 ```xml
 <project>
   <properties>
+    <!-- you can use 1.7 if targeting KitKat (19) or higher -->
     <maven.compiler.source>1.7</maven.compiler.source>
     <maven.compiler.target>1.7</maven.compiler.target>
   </properties>
