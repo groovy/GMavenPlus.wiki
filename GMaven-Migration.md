@@ -13,7 +13,8 @@ Below are the items I don't plan on implementing at this time.  However, if thes
 
  * The GroovyMojo (this is unnecessary since you can compile your mojo like any other Groovy class when you use [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html))
  * The stack trace sanitization feature (this should be configurable with Groovy's debug property instead)
- * gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed).
+ * gmaven-archetypes and gmaven-examples (I thought the usage is so simple that between the Maven site and the integration tests these aren't really needed.)
+ * The groovy-jar type (I felt it was wrong to change the type just because Groovy was used.  Types should be used for what it is, not how it was made.  Plus it wouldn't work for polyglot builds.)
 
 **Will GMavenPlus fix my stub generation issues?**
 
