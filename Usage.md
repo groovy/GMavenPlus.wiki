@@ -1,4 +1,4 @@
-The two most common use cases for GMavenPlus are executing Groovy scripts and compiling Groovy sources.  However, there are other usages available.  Such as generating GroovyDoc, and launching a Groovy shell or console bound to a Maven project, which you can read about on our [[examples]] page.
+The two most popular use cases for GMavenPlus are executing Groovy scripts and compiling Groovy sources.  However, there are other usages available.  Such as generating GroovyDoc, and launching a Groovy shell or console bound to a Maven project, which you can read about on our [[examples]] page.
 
 ## Executing a Groovy script ##
 
@@ -26,11 +26,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <configuration>
         <scripts>
           <script><![CDATA[
-            @Grapes([
-              @Grab(group='org.apache.commons', module='commons-lang3', version='3.3.2')
-            ])
-            import org.apache.commons.lang3.SystemUtils
-            println("Java version is " + SystemUtils.JAVA_VERSION)
+            // your script here
           ]]></script>
         </scripts>
       </configuration>
