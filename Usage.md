@@ -1,4 +1,57 @@
-## Compiling your Groovy sources
+The two most common use cases for GMavenPlus are executing Groovy scripts and compiling Groovy sources.  However, there are other usages available.  Such as generating GroovyDoc, and launching a Groovy shell or console bound to a Maven project, which you can read about on our [[examples]] page.
+
+## Executing a Groovy script ##
+
+You may choose to bind your execution to any phase you wish.  In this example, it is not bound to any phase and must be called explicitly like this
+
+`mvn gplus:execute`
+
+### Configuring GMavenPlus ###
+
+```xml
+<project>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.gmavenplus</groupId>
+        <artifactId>gmavenplus-plugin</artifactId>
+        <version>1.5</version>
+        <executions>
+          <execution>
+            <goals>
+              <goal>execute</goal>
+            </goals>
+          </execution>
+        </executions>
+      <configuration>
+        <scripts>
+          <script><![CDATA[
+            @Grapes([
+              @Grab(group='org.apache.commons', module='commons-lang3', version='3.3.2')
+            ])
+            import org.apache.commons.lang3.SystemUtils
+            println("Java version is " + SystemUtils.JAVA_VERSION)
+          ]]></script>
+        </scripts>
+      </configuration>
+      <dependencies>
+        <dependency>
+          <groupId>org.codehaus.groovy</groupId>
+          <artifactId>groovy-all</artifactId>
+          <!-- any version of Groovy \>= 1.5.0 should work here -->
+          <version>2.4.4</version>
+          <scope>runtime</scope>
+        </dependency>
+      </dependencies>
+    </plugin>
+  </plugins>
+  </build>
+</project>
+```
+
+More advanced usages can be found on our [[examples]] page.
+
+## Compiling your Groovy sources ##
 
 The compilation goals (including those for joint compilation) for GMavenPlus are bound to their respective phases in the build lifecycle.  So to compile your sources, you need only tell maven how much of the lifecycle to execute. The following will compile your sources:
 
@@ -10,7 +63,7 @@ To compile your test sources, you'll do:
 
 The above command will execute both compiler:compile and compiler:testCompile since the compile phase happens a few phases before the test-compile phase.
 
-## Configuring GMavenPlus
+### Configuring GMavenPlus ###
 
 ```xml
 <project>
@@ -63,13 +116,15 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
-      <version>2.4.3</version>
+      <version>2.4.4</version>
     </dependency>
   </dependencies>
 </project>
 ```
 
-##Why do I need so many goals?##
+More advanced usages can be found on our [[examples]] page.
+
+### Why do I need so many goals? ###
 
 Because we need to mix Groovy and Java lifecycles together.  The only other way to do this is a with a custom lifecycle.  This seemed inappropriate since you have to introduce a new type (which both GMaven and GMavenPlus did at one time as groovy-jar).  But what if you are mixing Groovy, Java, and another language (maybe Scala)?  We'd have to define types for all the combinations.  It also seemed inappropriate that consumers of your artifact should be aware of the fact it was written in another language.
 
