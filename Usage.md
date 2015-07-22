@@ -90,7 +90,8 @@ The above command will execute both compiler:compile and compiler:testCompile si
       </plugin>
       <plugin>
         <!-- if including source jars, use the no-fork goals
-             otherwise both the Groovy sources and Java stub sources will get included in your jar -->
+             otherwise both the Groovy sources and Java stub sources
+             will get included in your jar -->
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-source-plugin</artifactId>
         <!-- source plugin \> = 2.1 is required to use the no-fork goals -->
