@@ -30,7 +30,7 @@ The goal of this page is to help a developer understand the differences between 
 
 * Tighter integration with Maven paradigm than groovyc
 * Has been around longer than GMavenPlus
-* Supports execution of Groovy scripts within pom
+* Supports execution of Groovy scripts
 * Allows Groovy configuration options to be passed to the compiler
 * Uses Groovy's compilation APIs underneath (with the exception of stub generation,which was forked to preserve the Javadoc for use with Maven mojos)
 * You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
@@ -62,7 +62,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Allows generation of API docs without stubs
 * Source code is smaller and simpler than GMaven
 * Lets you specify the version of Groovy to use
-* Supports execution of Groovy scripts within pom
+* Supports execution of Groovy scripts
 * Allows Groovy configuration options to be passed to the compiler
 * Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Uses Groovy's compilation APIs underneath
@@ -89,7 +89,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Doesn't support [invokedynamic](http://jira.codehaus.org/browse/GRECLIPSE-1582)
 * Doesn't let you specify version of Groovy to use
 * Doesn't support API docs generation
-* Doesn't support execution of Groovy scripts within pom
+* Doesn't support execution of Groovy scripts
 * Doesn't allow Groovy configuration options to be passed to the compiler (because it's a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html))
 * Doesn't support [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Cannot choose between Eclipse compiler and standard Java compiler
@@ -117,6 +117,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 * Doesn't support interactive shell/console on your project
+* Doesn't support execution of Groovy scripts
 
 ##[Gradle](http://www.gradle.org/)##
 
@@ -125,6 +126,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Uses the Groovyc Ant task underneath, so should have good compatibility
 * Supports invokedynamic
 * Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
+* Supports execution of Groovy scripts
 * Can write build in Groovy
 * Increasingly popular in the Groovy community (Groovy itself is built with Gradle)
 * Supports Groovydoc generation
