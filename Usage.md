@@ -1,4 +1,4 @@
-The two most popular use cases for GMavenPlus are executing Groovy scripts and compiling Groovy sources.  However, there are other usages available.  Such as generating GroovyDoc, and launching a Groovy shell or console bound to a Maven project, which you can read about on our [[examples]] page.
+The two most popular use cases for GMavenPlus are [executing Groovy scripts](#executing-a-groovy-script) and [compiling Groovy sources](#compiling-groovy-sources).  However, there are other usages available.  Such as generating GroovyDoc, and launching a Groovy shell or console bound to a Maven project, which you can read about on our [[examples]] page.
 
 ## Executing a Groovy script ##
 
@@ -47,7 +47,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
 
 More advanced usages can be found on our [[examples]] page.
 
-## Compiling your Groovy sources ##
+## Compiling Groovy sources ##
 
 The compilation goals (including those for joint compilation) for GMavenPlus are bound to their respective phases in the build lifecycle.  So to compile your sources, you need only tell maven how much of the lifecycle to execute. The following will compile your sources:
 
