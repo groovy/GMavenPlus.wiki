@@ -144,7 +144,7 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 ## Configuration Script
 
-To use a [configuration script](http://groovy-lang.org/dsls.html#compilation-customizers), you just need to  tell GMavenPlus where your script is.  To do that, add something like this to your `pom.xml`:
+To compile using a [configuration script](http://groovy-lang.org/dsls.html#compilation-customizers), you just need to  tell GMavenPlus where your script is.  To do that, add something like this to your `pom.xml`:
 
 ```xml
 <project>
