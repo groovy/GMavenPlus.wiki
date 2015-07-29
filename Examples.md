@@ -3,6 +3,7 @@ The following examples describe the various ways GMavenPlus can be used.
 * [Pure Groovy Compilation](#pure-groovy-compilation)
 * [Joint Compilation](#joint-compilation)
 * [InvokeDynamic Compilation](#invokedynamic-compilation)
+* [Configuration Script](#configuration script)
 * [Android Compilation](#android-compilation)
 * [Additional Sources](#additional-sources)
 * [GroovyDoc](#groovydoc)
@@ -133,6 +134,46 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
       <version>2.4.4</version>
       <classifier>indy</classifier>
+    </dependency>
+  </dependencies>
+</project>
+```
+To compile both the main and test Groovy sources, simply execute the normal compile phase from the default lifecycle:
+
+`mvn compile`
+
+## Configuration Script
+
+To use a [configuration script](http://groovy-lang.org/dsls.html#compilation-customizers), you just need to  tell GMavenPlus where your script is.  To do that, add something like this to your `pom.xml`:
+
+```xml
+<project>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.gmavenplus</groupId>
+        <artifactId>gmavenplus-plugin</artifactId>
+        <version>1.5</version>
+        <executions>
+          <execution>
+            <goals>
+              <goal>compile</goal>
+              <goal>testCompile</goal>
+            </goals>
+          </execution>
+        </executions>
+        <configuration>
+          <configScript>config.groovy</configScript>
+        </configuration>
+      </plugin>
+    </plugins>
+   </build>
+  <dependencies>
+    <dependency>
+      <groupId>org.codehaus.groovy</groupId>
+      <artifactId>groovy-all</artifactId>
+      <!-- any version of Groovy \>= 2.1.0-beta-1 should work here -->
+      <version>2.4.4</version>
     </dependency>
   </dependencies>
 </project>
