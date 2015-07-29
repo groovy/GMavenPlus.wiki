@@ -3,7 +3,7 @@ The following examples describe the various ways GMavenPlus can be used.
 * [Pure Groovy Compilation](#pure-groovy-compilation)
 * [Joint Compilation](#joint-compilation)
 * [InvokeDynamic Compilation](#invokedynamic-compilation)
-* [Configuration Script](#configuration script)
+* [Configuration Script](#configuration-script)
 * [Android Compilation](#android-compilation)
 * [Additional Sources](#additional-sources)
 * [GroovyDoc](#groovydoc)
