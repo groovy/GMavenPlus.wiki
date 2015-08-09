@@ -130,11 +130,12 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Can write build in Groovy
 * Increasingly popular in the Groovy community (Groovy itself is built with Gradle)
 * Supports Groovydoc generation
+* Supports interactive shell bound to your project, either through defining your own task (as mentioned in [GRADLE-2880](http://issues.gradle.org/browse/GRADLE-2880)), or with the new [gradle-groovysh-plugin](https://github.com/tkruse/gradle-groovysh-plugin).
 
 **Cons**
 
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
-* No built-in support for interactive shell/console on your project (but you define your own task for this as mentioned in [GRADLE-2880](http://issues.gradle.org/browse/GRADLE-2880))
+* No built-in support for interactive shell/console on your project (but you define 
 
 ##A Special Thanks##
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
