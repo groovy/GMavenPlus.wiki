@@ -145,7 +145,7 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 ## Dynamic Properties
 
-You can define properties dynamically in the middle of the maven run so that later maven goals can react to that property.  This only works for adding properties, updating an existing property will not work.  In this example, the version of the project is introspected and maven "deploy" like functionality is created for writing on SNAPSHOT or RELEASE docker registries.  (from [stackoverflow](http://stackoverflow.com/questions/17425684/maven-change-properties-on-the-fly-runtime/35731118#35731118))
+You can define properties dynamically in the middle of the maven run so that later maven goals can react to that property.  This only works for adding properties, updating an existing property will not work.  This gives you Maven Plugin like capability without the overhead of setting up a separate plugin codebase.  In this example, the version of the project is introspected and maven "deploy" like functionality is created for writing on SNAPSHOT or RELEASE docker registries.  (from [stackoverflow](http://stackoverflow.com/questions/17425684/maven-change-properties-on-the-fly-runtime/35731118#35731118))
 
 ```xml
   <plugin>
