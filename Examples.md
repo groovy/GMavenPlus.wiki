@@ -3,6 +3,7 @@ The following examples describe the various ways GMavenPlus can be used.
 * [Pure Groovy Compilation](#pure-groovy-compilation)
 * [Joint Compilation](#joint-compilation)
 * [InvokeDynamic Compilation](#invokedynamic-compilation)
+* [Dynamic Properties](#dynamic-properties)
 * [Configuration Script](#configuration-script)
 * [Android Compilation](#android-compilation)
 * [Additional Sources](#additional-sources)
@@ -141,6 +142,78 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
 To compile both the main and test Groovy sources, simply execute the normal compile phase from the default lifecycle:
 
 `mvn compile`
+
+## Dynamic Properties
+
+You can define properties dynamically in the middle of the maven run so that later maven goals can react to that property.  This only works for adding properties, updating an existing property will not work.  In this example, the version of the project is introspected and maven "deploy" like functionality is created for writing on SNAPSHOT or RELEASE docker registries.  (from [stackoverflow](http://stackoverflow.com/questions/17425684/maven-change-properties-on-the-fly-runtime/35731118#35731118))
+
+```
+  <plugin>
+    <groupId>org.codehaus.mojo</groupId>
+    <artifactId>build-helper-maven-plugin</artifactId>
+    <version>1.10</version>
+    <executions>
+      <execution>
+        <id>parse-version</id>
+        <goals>
+          <goal>parse-version</goal>
+        </goals>
+      </execution>
+    </executions>
+  </plugin>
+
+  <plugin>
+    <groupId>org.codehaus.gmavenplus</groupId>
+    <artifactId>gmavenplus-plugin</artifactId>
+    <version>1.5</version>
+    <dependencies>
+      <dependency>
+        <groupId>org.codehaus.groovy</groupId>
+        <artifactId>groovy-all</artifactId>
+        <version>2.4.4</version>
+        <scope>runtime</scope>
+      </dependency>
+      <dependency>
+        <groupId>ch.qos.logback</groupId>
+        <artifactId>logback-classic</artifactId>
+        <version>1.0.13</version>
+        <scope>runtime</scope>
+      </dependency>
+    </dependencies>
+    <executions>
+      <execution>
+        <id>add-dynamic-properties</id>
+        <phase>initialize</phase>
+        <goals>
+          <goal>execute</goal>
+        </goals>
+        <configuration>
+          <scripts>
+            <script>
+<![CDATA[
+import java.text.SimpleDateFormat;
+
+Date now = new Date()
+SimpleDateFormat timestamp = new SimpleDateFormat("yyyyMMdd.HHmmss");
+
+myver  = "${project.version}"
+myqual = "${parsedVersion.qualifier}"
+myrepo = (myqual == "SNAPSHOT") ? "${docker.repo.snapshot}" : "${docker.repo.release}"
+mytag  = (myqual == "SNAPSHOT") ? myver + "-" + timestamp.format(now) : myver
+
+project.properties.setProperty('docker.repo.name', myrepo)
+project.properties.setProperty('docker.image.tag', mytag) 
+
+log.info("Docker repository name is " + project.properties['docker.repo.name'])
+log.info("Docker image tag is " + project.properties['docker.image.tag'])
+]]>
+            </script>
+          </scripts>
+        </configuration>
+      </execution>
+    </executions>
+  </plugin>
+```
 
 ## Configuration Script
 
