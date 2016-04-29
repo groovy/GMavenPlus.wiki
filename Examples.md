@@ -449,7 +449,7 @@ To make this easy to invoke (like above), you may want to add the plugin group t
 ```xml
 <pluginGroups>
   <pluginGroup>org.codehaus.gmavenplus</pluginGroup>
-<pluginGroups>
+</pluginGroups>
 ```
 
 ## Add Groovydoc to Site
