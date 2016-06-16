@@ -1,6 +1,6 @@
 The goal of this page is to help a developer understand the differences between build tools, as it applies to Groovy integration.  It is meant to be unbiased, not an "us vs them" marketing page.  Feel free to correct any errors.
 
-##[groovyc Ant Task](http://groovy.codehaus.org/The+groovyc+Ant+Task)##
+##[groovyc Ant Task](http://groovy-lang.org/groovyc.html#_ant_task)##
 
 **Pros**
 
