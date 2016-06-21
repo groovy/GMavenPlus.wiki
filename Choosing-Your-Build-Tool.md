@@ -7,13 +7,13 @@ The goal of this page is to help a developer understand the differences between 
 * Maintained by Groovy team, updated at the same time as Groovy releases
 * Supports invokedynamic
 * Available for all Groovy versions
-* You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](http://groovy.codehaus.org/Compiling+With+Maven2)
+* You can use pretty much the same setup from your Ant projects in Maven [via the AntRun Plugin](https://gist.github.com/keeganwitt/d56b4b81165a264061d5)
 * Allows generation of API docs without stubs
 * Lets you specify the version of Groovy to use
 * Allows Groovy configuration options to be passed to the compiler
 * Supports [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
 * Uses Groovy's compilation APIs underneath
-* Can write build in Groovy with [Gant](http://gant.codehaus.org/)
+* Can write build in Groovy with [Gant](https://gant.github.io/)
 * Supports Groovydoc generation (by groovdoc task)
 
 **Cons**
@@ -25,7 +25,7 @@ The goal of this page is to help a developer understand the differences between 
 * Doesn't support execution of Groovy scripts
 * Doesn't support interactive shell/console on your project
 
-##[GMaven 1](http://docs.codehaus.org/display/GMAVEN/Home)##
+##[GMaven 1](https://groovy.github.io/gmaven/)##
 **Pros**
 
 * Tighter integration with Maven paradigm than groovyc
@@ -33,7 +33,7 @@ The goal of this page is to help a developer understand the differences between 
 * Supports execution of Groovy scripts
 * Allows Groovy configuration options to be passed to the compiler
 * Uses Groovy's compilation APIs underneath (with the exception of stub generation,which was forked to preserve the Javadoc for use with Maven mojos)
-* You can run Groovy [tools](http://docs.codehaus.org/display/GMAVEN/Running+Groovy+Tools) without any additional installation or configuration
+* You can run Groovy tools (like GroovyConsole, GroovyShell, etc) without any additional installation or configuration
 * Supports Groovy mojos (although you can't use versions of Groovy newer than 1.6 for this)
 * Supports interactive shell/console on your project
 
@@ -77,7 +77,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
-##[Groovy Eclipse Compiler Plugin for Maven](http://groovy.codehaus.org/Groovy-Eclipse+compiler+plugin+for+Maven)##
+##[Groovy Eclipse Compiler Plugin for Maven](https://github.com/groovy/groovy-eclipse/wiki/Groovy-Eclipse-Maven-plugin)##
 **Pros**
 
 * Doesn't use stubs for mixed compilation
