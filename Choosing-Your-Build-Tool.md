@@ -1,6 +1,6 @@
 The goal of this page is to help a developer understand the differences between build tools, as it applies to Groovy integration.  It is meant to be unbiased, not an "us vs them" marketing page.  Feel free to correct any errors.
 
-##[groovyc Ant Task](http://groovy-lang.org/groovyc.html#_ant_task)##
+## [groovyc Ant Task](http://groovy-lang.org/groovyc.html#_ant_task)
 
 **Pros**
 
@@ -25,7 +25,7 @@ The goal of this page is to help a developer understand the differences between 
 * Doesn't support execution of Groovy scripts
 * Doesn't support interactive shell/console on your project
 
-##[GMaven 1](https://groovy.github.io/gmaven/)##
+## [GMaven 1](https://groovy.github.io/gmaven/)
 **Pros**
 
 * Tighter integration with Maven paradigm than groovyc
@@ -49,11 +49,11 @@ The goal of this page is to help a developer understand the differences between 
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
-##[GMaven 2](http://groovy.github.io/gmaven/)##
+## [GMaven 2](http://groovy.github.io/gmaven/)
 GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your Maven build.  As such, many of the pros/cons don't apply.  Additionally, it doesn't seem to be actively maintained and has never had a public release.
 
 
-##[GMavenPlus](http://github.com/keeganwitt/GMavenPlus)##
+## [GMavenPlus](http://github.com/keeganwitt/GMavenPlus)
 **Pros**
 
 * Uses reflection to access Groovy APIs, so except for new features (e.g. invokedynamic), you can use newer versions of Groovy without waiting for a new release
@@ -77,7 +77,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Not a [standard compiler plugin](http://maven.apache.org/plugins/maven-compiler-plugin/non-javac-compilers.html)
 
 
-##[Groovy Eclipse Compiler Plugin for Maven](https://github.com/groovy/groovy-eclipse/wiki/Groovy-Eclipse-Maven-plugin)##
+## [Groovy Eclipse Compiler Plugin for Maven](https://github.com/groovy/groovy-eclipse/wiki/Groovy-Eclipse-Maven-plugin)
 **Pros**
 
 * Doesn't use stubs for mixed compilation
@@ -101,7 +101,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Doesn't support Groovydoc generation
 
 
-##[Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)##
+## [Buildr](http://buildr.apache.org/rdoc/Buildr/Groovy/Groovyc.html)
 
 **Pros**
 
@@ -119,7 +119,7 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 * Doesn't support interactive shell/console on your project
 * Doesn't support execution of Groovy scripts
 
-##[Gradle](http://www.gradle.org/)##
+## [Gradle](http://www.gradle.org/)
 
 **Pros**
 
@@ -136,5 +136,5 @@ GMaven 2 isn't a build tool, it only lets you run Groovy scripts as part of your
 
 * Doesn't support Groovy mojos, except through [Java 5 annotations](http://maven.apache.org/plugin-tools/maven-plugin-plugin/examples/using-annotations.html)
 
-##A Special Thanks##
+## A Special Thanks
 While on the topic of other build tools, I'd like to extend a special thanks to the authors of the GMaven and groovyc projects.  Your work greatly increased my understanding of the Groovy tools classes and saved me loads of time.  Thank you.
