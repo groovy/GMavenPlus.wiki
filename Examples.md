@@ -32,7 +32,7 @@ To compile Groovy code as part of the project compilation when there are no depe
               <goal>addSources</goal>
               <goal>addTestSources</goal>
               <goal>compile</goal>
-              <goal>testCompile</goal>
+              <goal>compileTests</goal>
             </goals>
           </execution>
         </executions>
@@ -72,8 +72,8 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
               <goal>addTestSources</goal>
               <goal>generateStubs</goal>
               <goal>compile</goal>
-              <goal>testGenerateStubs</goal>
-              <goal>testCompile</goal>
+              <goal>generateTestStubs</goal>
+              <goal>compileTests</goal>
               <goal>removeStubs</goal>
               <goal>removeTestStubs</goal>
             </goals>
@@ -118,7 +118,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
           <execution>
             <goals>
               <goal>compile</goal>
-              <goal>testCompile</goal>
+              <goal>compileTests</goal>
             </goals>
           </execution>
         </executions>
@@ -231,7 +231,7 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
           <execution>
             <goals>
               <goal>compile</goal>
-              <goal>testCompile</goal>
+              <goal>compileTests</goal>
             </goals>
           </execution>
         </executions>
@@ -279,7 +279,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
               <goal>addSources</goal>
               <goal>addTestSources</goal>
               <goal>compile</goal>
-              <goal>testCompile</goal>
+              <goal>compileTests</goal>
             </goals>
           </execution>
         </executions>
@@ -336,7 +336,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
           <execution>
             <goals>
               <goal>compile</goal>
-              <goal>testCompile</goal>
+              <goal>compileTests</goal>
             </goals>
           </execution>
         </executions>
@@ -471,7 +471,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
             <phase>site</phase>
             <goals>
               <goal>generateStubs</goal>
-              <goal>testGenerateStubs</goal>
+              <goal>generateTestStubs</goal>
               <goal>groovydoc</goal>
               <goal>testGroovydoc</goal>
             </goals>
