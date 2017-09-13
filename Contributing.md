@@ -1,4 +1,4 @@
-# How can contribute?
+# How to contribute?
 
 We always welcome patches and bug reports.  If you don't want to dig into the code, we can always use more testers.  Regular patchers may be given full dev access.  We use [Travis](https://travis-ci.org/groovy/GMavenPlus) as our CI tool.
 
