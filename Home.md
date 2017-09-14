@@ -6,7 +6,7 @@ Welcome to the GMavenPlus wiki!
 * InvokeDynamic instructions can be found [[here|Examples#invokedynamic-compilation]].
 * Android instructions can be found [[here|Examples#android-compilation]].
 * Looking for more examples of usage?  Check out the [[Examples]] page.
-* Need help?  Ask in our [Google group](https://groups.google.com/forum/#!forum/gmavenplus).
+* Need help?  Ask in our [Google group](https://groups.google.com/forum/#!forum/gmavenplus) or [Slack](https://groovy-community.slack.com/messages/C2SLAV9FY/).
 
 ## More Links
 * Trying to decide if GMavenPlus is right for your project? Check out [[Choosing Your Build Tool]].
