@@ -473,7 +473,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
               <goal>generateStubs</goal>
               <goal>generateTestStubs</goal>
               <goal>groovydoc</goal>
-              <goal>testGroovydoc</goal>
+              <goal>groovydocTests</goal>
             </goals>
           </execution>
         </executions>
