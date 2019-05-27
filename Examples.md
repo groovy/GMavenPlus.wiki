@@ -9,6 +9,7 @@ The following examples describe the various ways GMavenPlus can be used.
 * [Additional Sources](#additional-sources)
 * [GroovyDoc](#groovydoc)
 * [Add GroovyDoc to Site](#add-groovydoc-to-site)
+* [GroovyDoc jars](#groovydoc-jars)
 * [Execute Scripts](#execute-scripts)
 * [Groovy Console](#groovy-console)
 * [Groovy Shell](#groovy-shell)
@@ -56,7 +57,7 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 ## Joint Compilation
 
-To compile projects where you have mixed Java and Groovy (with dependencies between the two), you'll need to generate stubs in addition to normal compilation.  To do this, you should add something similar to the following in your `pom.xml`:
+To compile projects where you have mixed Java and Groovy (with dependencies between the two), you'll need to generate stubs in addition to normal compilation. To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -106,7 +107,7 @@ To compile both the main and test Groovy and Java sources, simply execute the no
 
 ## InvokeDynamic Compilation
 
-To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/technotes/guides/vm/multiple-language-support.html#invokedynamic), you need to include the Groovy jar that [supports it](http://groovy.codehaus.org/InvokeDynamic+support) and set the configuration option.  If you only include the Groovy indy jar without setting the configuration option only Groovy's classes will take advantage of invokedynamic, your classes will not.  To do this, you should add something similar to the following in your `pom.xml`:
+To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/technotes/guides/vm/multiple-language-support.html#invokedynamic), you need to include the Groovy jar that [supports it](http://groovy.codehaus.org/InvokeDynamic+support) and set the configuration option. If you only include the Groovy indy jar without setting the configuration option only Groovy's classes will take advantage of invokedynamic, your classes will not. To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -148,7 +149,7 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 ## Dynamic Properties
 
-You can define properties dynamically in the middle of the maven run so that later maven goals can react to that property.  This only works for adding properties, updating an existing property will not work.  This gives you Maven Plugin like capability without the overhead of setting up a separate plugin codebase.  In this example, the version of the project is introspected and maven "deploy" like functionality is created for writing on SNAPSHOT or RELEASE docker registries.  (from [stackoverflow](http://stackoverflow.com/questions/17425684/maven-change-properties-on-the-fly-runtime/35731118#35731118))
+You can define properties dynamically in the middle of the maven run so that later maven goals can react to that property. This only works for adding properties, updating an existing property will not work. This gives you Maven Plugin like capability without the overhead of setting up a separate plugin codebase. In this example, the version of the project is introspected and maven "deploy" like functionality is created for writing on SNAPSHOT or RELEASE docker registries. (from [stackoverflow](http://stackoverflow.com/questions/17425684/maven-change-properties-on-the-fly-runtime/35731118#35731118))
 
 ```xml
   <plugin>
@@ -221,7 +222,7 @@ log.info("Docker image tag is " + project.properties['docker.image.tag'])
 
 ## Configuration Script
 
-To compile using a [configuration script](http://groovy-lang.org/dsls.html#compilation-customizers), you just need to  tell GMavenPlus where your script is.  To do that, add something like this to your `pom.xml`:
+To compile using a [configuration script](http://groovy-lang.org/dsls.html#compilation-customizers), you just need to  tell GMavenPlus where your script is. To do that, add something like this to your `pom.xml`:
 
 ```xml
 <project>
@@ -328,7 +329,7 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 ## Additional Sources
 
-If you have sources that don't have the default extension (.groovy) or are in non-default directories (src/main/groovy and src/test/groovy) you must configure GMavenPlus to recognize those sources.  To do this, you should add something similar to the following in your `pom.xml`:
+If you have sources that don't have the default extension (.groovy) or are in non-default directories (src/main/groovy and src/test/groovy) you must configure GMavenPlus to recognize those sources. To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -417,9 +418,9 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 `mvn compile`
 
-## Groovydoc
+## GroovyDoc
 
-To generate Groovydoc for mixed Groovy and Java projects manually, you only need add the plugin (no need to configure any executions).  To do this, you should add something similar to the following in your  `pom.xml`:
+To generate GroovyDoc for mixed Groovy and Java projects manually, you only need add the plugin (no need to configure any executions). To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -437,6 +438,7 @@ To generate Groovydoc for mixed Groovy and Java projects manually, you only need
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
+      <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
       <version>2.5.7</version>
       <type>pom</type>
     </dependency>
@@ -444,7 +446,7 @@ To generate Groovydoc for mixed Groovy and Java projects manually, you only need
 </project>
 ```
 
-To generate the groovydoc for the main sources, simply execute GMavenPlus's groovydoc goal:
+To generate the groovyDoc for the main sources, simply execute GMavenPlus's groovydoc goal:
 
 `mvn gplus:groovydoc`
 
@@ -460,11 +462,9 @@ To make this easy to invoke (like above), you may want to add the plugin group t
 </pluginGroups>
 ```
 
-## Add Groovydoc to Site
+## Add GroovyDoc to Site
 
-Note that this mojo is not set up to be used in the \<reporting\> section.  So you will need to set the `<outputDirectory>` and `<executions>`
-  to mimic this functionality.  To do this, you should add something
-  similar to the following in your `pom.xml`:
+Note that this mojo is not set up to be used in the \<reporting\> section. So you will need to set the `<outputDirectory>` and `<executions>` to mimic this functionality. To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -492,7 +492,8 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
-      <!-- any version of Groovy \>= 1.8.2 should work here -->
+      <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
+      <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
       <version>2.5.7</version>
       <type>pom</type>
     </dependency>
@@ -500,7 +501,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section.  So y
 </project>
 ```
 
-To generate the groovydoc for the main sources, simply execute the normal site phase from the default lifecycle:
+To generate the groovyDoc for the main sources, simply execute the normal site phase from the default lifecycle:
 
 `mvn site`
 
@@ -509,9 +510,58 @@ Keep in mind that you can exclude the stub generation goals from the execution i
 * You don't have any Java that Groovy classes use
 * Another execution has already generated the stubs (typical in site lifecycle)
 
+
+## GroovyDoc Jars
+
+GMavenPlus can create jar archives and bind them to the project. To do this, you should add something
+  similar to the following in your `pom.xml`:
+
+```xml
+<project>
+  <build>
+    <plugins>
+      <plugin>
+        <groupId>org.codehaus.gmavenplus</groupId>
+        <artifactId>gmavenplus-plugin</artifactId>
+        <version>1.7.1</version>
+        <executions>
+          <execution>
+            <phase>site</phase>
+            <goals>
+              <goal>generateStubs</goal>
+              <goal>generateTestStubs</goal>
+              <goal>groovydoc-jar</goal>
+              <goal>groovydocTests-jar</goal>
+            </goals>
+          </execution>
+        </executions>
+      </plugin>
+    </plugins>
+  </build>
+  <dependencies>
+    <dependency>
+      <groupId>org.codehaus.groovy</groupId>
+      <artifactId>groovy-all</artifactId>
+      <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
+      <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
+      <version>2.5.7</version>
+      <type>pom</type>
+    </dependency>
+  </dependencies>
+</project>
+```
+
+By default, these goals will also invoke `groovydoc`/`groovydocTests` goals. If you've already generated the GroovyDoc previously in the lifecycle, you can skip this by setting `invokeGroovyDoc` to `false`.
+
+Also keep in mind that you can exclude the stub generation goals from the execution if
+
+* You don't have any Java that Groovy classes use
+* Another execution has already generated the stubs (typical in site lifecycle)
+
+
 ## Execute Scripts
 
-Note that if you'd like to separate script dependencies from those of your project, you can use Groovy's [@Grab](http://groovy.codehaus.org/Grape) annotation instead of making them plugin dependencies if you prefer.  Any plugin dependencies and any project test dependencies are also available for use in your scripts (remember that test scope also includes compile scope).  This example demonstrates all three ways of including dependencies.  Note that Maven will try to filter dollar curly references, so you'll need to either make sure the names don't collide or use the dollar without the curly if you don't want that to happen.  Note that you can also add your own properties to use in the script (that can be set from the POM's properties or the command line.  To execute Groovy scripts in build, add something similar to the following in your `pom.xml`:
+Note that if you'd like to separate script dependencies from those of your project, you can use Groovy's [@Grab](http://groovy.codehaus.org/Grape) annotation instead of making them plugin dependencies if you prefer. Any plugin dependencies and any project test dependencies are also available for use in your scripts (remember that test scope also includes compile scope). This example demonstrates all three ways of including dependencies. Note that Maven will try to filter dollar curly references, so you'll need to either make sure the names don't collide or use the dollar without the curly if you don't want that to happen. Note that you can also add your own properties to use in the script (that can be set from the POM's properties or the command line. To execute Groovy scripts in build, add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
