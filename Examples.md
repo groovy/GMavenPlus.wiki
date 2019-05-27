@@ -1,4 +1,4 @@
-The following examples describe the various ways GMavenPlus can be used.
+The following examples describe some popular ways GMavenPlus can be used.
 
 * [Pure Groovy Compilation](#pure-groovy-compilation)
 * [Joint Compilation](#joint-compilation)
