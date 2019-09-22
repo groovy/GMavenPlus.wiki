@@ -26,7 +26,7 @@ To compile Groovy code as part of the project compilation when there are no depe
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <goals>
@@ -45,7 +45,7 @@ To compile Groovy code as part of the project compilation when there are no depe
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.5.0 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -66,7 +66,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <goals>
@@ -93,7 +93,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -116,7 +116,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <goals>
@@ -136,7 +136,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
       <classifier>indy</classifier>
     </dependency>
@@ -155,7 +155,7 @@ You can define properties dynamically in the middle of the maven run so that lat
   <plugin>
     <groupId>org.codehaus.mojo</groupId>
     <artifactId>build-helper-maven-plugin</artifactId>
-    <version>1.10</version>
+    <version>3.0.0</version>
     <executions>
       <execution>
         <id>parse-version</id>
@@ -169,19 +169,19 @@ You can define properties dynamically in the middle of the maven run so that lat
   <plugin>
     <groupId>org.codehaus.gmavenplus</groupId>
     <artifactId>gmavenplus-plugin</artifactId>
-    <version>1.7.1</version>
+    <version>1.8.0</version>
     <dependencies>
       <dependency>
         <groupId>org.codehaus.groovy</groupId>
         <artifactId>groovy-all</artifactId>
-        <version>2.5.7</version>
+        <version>2.5.8</version>
         <type>pom</type>
         <scope>runtime</scope>
       </dependency>
       <dependency>
         <groupId>ch.qos.logback</groupId>
         <artifactId>logback-classic</artifactId>
-        <version>1.0.13</version>
+        <version>1.2.3</version>
         <scope>runtime</scope>
       </dependency>
     </dependencies>
@@ -231,7 +231,7 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <goals>
@@ -251,7 +251,7 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 2.1.0-beta-1 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -278,7 +278,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
        <executions>
           <execution>
             <goals>
@@ -293,12 +293,12 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
       <plugin>
         <groupId>com.jayway.maven.plugins.android.generation2</groupId>
         <artifactId>android-maven-plugin</artifactId>
-        <version>3.8.2</version>
+        <version>4.6.0</version>
         <extensions>true</extensions>
         <configuration>
           <sdk>
             <!-- a list of version codes is available here: https://developer.android.com/reference/android/os/Build.VERSION_CODES.html -->
-            <platform>21</platform>
+            <platform>28</platform>
             <!-- assumes ANDROID_HOME environment variable is set and SDK matching this version is installed there -->
           </sdk>
         </configuration>
@@ -315,7 +315,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
       <classifier>grooid</classifier>
     </dependency>
@@ -338,7 +338,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <goals>
@@ -407,7 +407,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.5.0 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -429,7 +429,7 @@ To generate GroovyDoc for mixed Groovy and Java projects manually, you only need
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
       </plugin>
     </plugins>
   </build>
@@ -439,7 +439,7 @@ To generate GroovyDoc for mixed Groovy and Java projects manually, you only need
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
       <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -473,7 +473,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section. So yo
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <phase>site</phase>
@@ -494,7 +494,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section. So yo
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
       <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -523,7 +523,7 @@ GMavenPlus can create jar archives and bind them to the project. To do this, you
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <phase>site</phase>
@@ -544,7 +544,7 @@ GMavenPlus can create jar archives and bind them to the project. To do this, you
       <artifactId>groovy-all</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
       <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
-      <version>2.5.7</version>
+      <version>2.5.8</version>
       <type>pom</type>
     </dependency>
   </dependencies>
@@ -573,7 +573,7 @@ Note that if you'd like to separate script dependencies from those of your proje
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <executions>
           <execution>
             <goals>
@@ -616,7 +616,7 @@ Note that if you'd like to separate script dependencies from those of your proje
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy-all</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>2.5.7</version>
+          <version>2.5.8</version>
           <type>pom</type>
           <scope>runtime</scope>
         </dependency>
@@ -629,7 +629,7 @@ Note that if you'd like to separate script dependencies from those of your proje
       <!-- this is here for both the script and the project to use -->
       <groupId>ch.qos.logback</groupId>
       <artifactId>logback-classic</artifactId>
-      <version>1.0.13</version>
+      <version>1.2.3</version>
     </dependency>
   </dependencies>
 </project>
@@ -658,13 +658,13 @@ If you're already using GMavenPlus in your project, no additional configuration 
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <dependencies>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-all</artifactId>
             <!-- any version of Groovy \>= 1.5.0 should work here -->
-            <version>2.5.7</version>
+            <version>2.5.8</version>
             <type>pom</type>
             <scope>runtime</scope>
           </dependency>
@@ -694,13 +694,13 @@ If want to be able to use the shell, you'll need to define the version of GMaven
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.7.1</version>
+        <version>1.8.0</version>
         <dependencies>
           <dependency>
             <groupId>org.codehaus.groovy</groupId>
             <artifactId>groovy-all</artifactId>
             <!-- any version of Groovy \>= 1.5.0 should work here -->
-            <version>2.5.7</version>
+            <version>2.5.8</version>
             <type>pom</type>
             <scope>runtime</scope>
           </dependency>
