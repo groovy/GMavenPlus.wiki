@@ -37,7 +37,6 @@ You may choose to bind your execution to any phase you wish.  In this example, i
           <!-- any version of Groovy \>= 1.5.0 should work here -->
           <version>3.0.3</version>
           <scope>runtime</scope>
-          <type>pom</type>
         </dependency>
       </dependencies>
     </plugin>
@@ -116,7 +115,6 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
       <version>3.0.3</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
