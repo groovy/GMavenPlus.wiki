@@ -15,7 +15,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.8.1</version>
+        <version>1.9.0</version>
         <executions>
           <execution>
             <goals>
@@ -33,9 +33,9 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <dependencies>
         <dependency>
           <groupId>org.codehaus.groovy</groupId>
-          <artifactId>groovy-all</artifactId>
+          <artifactId>groovy</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>2.5.8</version>
+          <version>3.0.3</version>
           <scope>runtime</scope>
           <type>pom</type>
         </dependency>
@@ -69,7 +69,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.8.1</version>
+        <version>1.9.0</version>
         <executions>
           <execution>
             <goals>
@@ -88,6 +88,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
+        <version>3.8.1</version>
       </plugin>
       <plugin>
         <!-- if including source jars, use the no-fork goals
@@ -96,7 +97,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-source-plugin</artifactId>
         <!-- source plugin \> = 2.1 is required to use the no-fork goals -->
-        <version>2.4</version>
+        <version>3.2.1</version>
         <executions>
           <execution>
             <id>attach-sources</id>
@@ -112,9 +113,9 @@ The above command will execute both compiler:compile and compiler:testCompile si
   <dependencies>
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
-      <version>2.5.8</version>
+      <version>3.0.3</version>
       <type>pom</type>
     </dependency>
   </dependencies>
