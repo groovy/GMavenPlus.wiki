@@ -35,7 +35,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>3.0.3</version>
+          <version>3.0.5</version>
           <scope>runtime</scope>
         </dependency>
       </dependencies>
@@ -114,7 +114,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
-      <version>3.0.3</version>
+      <version>3.0.5</version>
     </dependency>
   </dependencies>
 </project>
