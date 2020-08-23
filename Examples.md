@@ -607,6 +607,7 @@ Note that if you'd like to separate script dependencies from those of your proje
             assert "$project.name" == "${project.name}"
           ]]></script>
           <script>file:///${project.basedir}/src/main/resources/groovyScripts/someScript.groovy</script>
+          <script>${project.basedir}/src/main/resources/groovyScripts/someScript.groovy</script>
         </scripts>
       </configuration>
       <dependencies>
