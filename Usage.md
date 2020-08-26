@@ -15,7 +15,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.9.1</version>
+        <version>1.10.0</version>
         <executions>
           <execution>
             <goals>
