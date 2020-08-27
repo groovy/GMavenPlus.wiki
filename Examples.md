@@ -3,8 +3,8 @@ The following examples describe some popular ways GMavenPlus can be used.
 * [Pure Groovy Compilation](#pure-groovy-compilation)
 * [Joint Compilation](#joint-compilation)
 * [InvokeDynamic Compilation](#invokedynamic-compilation)
-* [Spock 1 & JUnit](#spock-1-&-junit)
-* [Spock 2 & JUnit](#spock-2-&-junit)
+* [Spock 1 and JUnit](#spock-1-and-junit)
+* [Spock 2 and JUnit](#spock-2-and-junit)
 * [Dynamic Properties](#dynamic-properties)
 * [Configuration Script](#configuration-script)
 * [Android Compilation](#android-compilation)
@@ -150,7 +150,7 @@ To compile both the main and test Groovy sources, simply execute the normal comp
 
 `mvn compile`
 
-## Spock 1 & JUnit
+## Spock 1 and JUnit
 
 Spock 1 works with JUnit 4, you can add that to your project like this
 
@@ -227,7 +227,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
 </project>
 ```
 
-## Spock 2 & JUnit
+## Spock 2 and JUnit
 
 Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the appropriate dependencies.
 
