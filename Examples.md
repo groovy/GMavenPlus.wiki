@@ -180,7 +180,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
     <dependency>
       <groupId>org.spockframework</groupId>
       <artifactId>spock-core</artifactId>
-        <version>1.3-groovy-2.5</version>
+      <version>1.3-groovy-2.5</version>
     </dependency>
   </dependencies>
 
@@ -278,7 +278,7 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
       <scope>test</scope>
     </dependency>
 
-    <!-- add dependecies below to run JUnit 4 style tests -->
+    <!-- add dependencies below to enable JUnit 4 style tests -->
     <dependency>
       <groupId>org.junit.vintage</groupId>
       <artifactId>junit-vintage-engine</artifactId>
@@ -303,12 +303,12 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
             <goals>
               <goal>addSources</goal>
               <goal>addTestSources</goal>
-             <goal>generateStubs</goal>
-             <goal>compile</goal>
-             <goal>generateTestStubs</goal>
+              <goal>generateStubs</goal>
+              <goal>compile</goal>
+              <goal>generateTestStubs</goal>
               <goal>compileTests</goal>
-             <goal>removeStubs</goal>
-             <goal>removeTestStubs</goal>
+              <goal>removeStubs</goal>
+              <goal>removeTestStubs</goal>
             </goals>
           </execution>
         </executions>
