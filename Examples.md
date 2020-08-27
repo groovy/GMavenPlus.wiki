@@ -171,12 +171,12 @@ Spock 1 works with JUnit 4, you can add that to your project like this
       <artifactId>groovy</artifactId>
       <version>2.5.13</version>
     </dependency>
-   <dependency>
-     <groupId>junit</groupId>
-     <artifactId>junit</artifactId>
-     <version>4.13</version>
-     <scope>test</scope>
-   </dependency>
+    <dependency>
+      <groupId>junit</groupId>
+      <artifactId>junit</artifactId>
+      <version>4.13</version>
+      <scope>test</scope>
+    </dependency>
     <dependency>
       <groupId>org.spockframework</groupId>
       <artifactId>spock-core</artifactId>
