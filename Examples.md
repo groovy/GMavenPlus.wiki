@@ -263,13 +263,13 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter-api</artifactId>
-      <version>5.6.2</version>
+      <version>5.7.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
       <artifactId>junit-jupiter-engine</artifactId>
-      <version>5.6.2</version>
+      <version>5.7.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -282,7 +282,7 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
     <dependency>
       <groupId>org.junit.vintage</groupId>
       <artifactId>junit-vintage-engine</artifactId>
-      <version>5.6.2</version>
+      <version>5.7.0</version>
       <scope>test</scope>
     </dependency>
     <dependency>
@@ -343,7 +343,7 @@ You can define properties dynamically in the middle of the maven run so that lat
   <plugin>
     <groupId>org.codehaus.mojo</groupId>
     <artifactId>build-helper-maven-plugin</artifactId>
-    <version>3.1.0</version>
+    <version>3.2.0</version>
     <executions>
       <execution>
         <id>parse-version</id>
