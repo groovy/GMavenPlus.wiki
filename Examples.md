@@ -761,6 +761,7 @@ Note that if you'd like to separate script dependencies from those of your proje
         <version>1.11.0</version>
         <executions>
           <execution>
+            <id>execute</id>
             <goals>
               <goal>execute</goal>
             </goals>
@@ -815,7 +816,7 @@ Note that if you'd like to separate script dependencies from those of your proje
 
 To execute your script(s), simply execute GMavenPlus's execute goal:
 
-`mvn gplus:execute`
+`mvn gplus:execute@execute`
 
 To make this easy to invoke (like above), you may want to add the plugin group to your `settings.xml`:
 
