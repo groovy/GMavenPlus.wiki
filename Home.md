@@ -6,6 +6,7 @@ Welcome to the GMavenPlus wiki!
 * InvokeDynamic instructions can be found [[here|Examples#invokedynamic-compilation]].
 * Android instructions can be found [[here|Examples#android-compilation]].
 * Looking for more examples of usage?  Check out the [[Examples]] page.
+* Maven site documentation is [here](http://groovy.github.io/GMavenPlus/index.html).
 * Need help?  Ask in our [Google group](https://groups.google.com/forum/#!forum/gmavenplus) or [Slack](https://groovy-community.slack.com/messages/C2SLAV9FY/).
 
 ## More Links
