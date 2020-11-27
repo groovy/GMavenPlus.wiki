@@ -247,7 +247,7 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
       <dependency>
         <groupId>org.spockframework</groupId>
         <artifactId>spock-bom</artifactId>
-        <version>2.0-M3-groovy-3.0</version>
+        <version>2.0-M4-groovy-3.0</version>
         <type>pom</type>
         <scope>import</scope>
       </dependency>
