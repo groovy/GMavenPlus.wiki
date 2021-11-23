@@ -15,7 +15,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
         <executions>
           <execution>
             <goals>
@@ -35,7 +35,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
           <groupId>org.codehaus.groovy</groupId>
           <artifactId>groovy</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
-          <version>3.0.7</version>
+          <version>3.0.9</version>
           <scope>runtime</scope>
         </dependency>
       </dependencies>
@@ -68,7 +68,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>1.13.0</version>
+        <version>1.13.1</version>
         <executions>
           <execution>
             <goals>
@@ -114,7 +114,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
-      <version>3.0.7</version>
+      <version>3.0.9</version>
     </dependency>
   </dependencies>
 </project>
