@@ -249,6 +249,8 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
         <groupId>org.spockframework</groupId>
         <artifactId>spock-bom</artifactId>
         <version>2.0-groovy-3.0</version>
+        <!-- use below for Groovy 4 -->
+        <!-- <version>2.2-M1-groovy-4.0</version> -->
         <type>pom</type>
         <scope>import</scope>
       </dependency>
@@ -260,6 +262,10 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <version>3.0.9</version>
+      <!-- use below for Groovy 4 -->
+      <!-- <groupId>org.apache.groovy</groupId> -->
+      <!-- <artifactId>groovy-all</artifactId> -->
+      <!-- <version>4.0.0</version> -->
       <type>pom</type>
     </dependency>
     <dependency>
