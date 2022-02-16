@@ -169,6 +169,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
       <groupId>org.codehaus.groovy</groupId>
       <artifactId>groovy-all</artifactId>
       <version>2.5.14</version>
+      <type>pom</type>
     </dependency>
     <dependency>
       <groupId>junit</groupId>
