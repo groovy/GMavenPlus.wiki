@@ -137,10 +137,9 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
   <dependencies>
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <artifactId>groovy</artifactId>
       <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
       <version>3.0.9</version>
-      <type>pom</type>
       <classifier>indy</classifier>
     </dependency>
   </dependencies>
