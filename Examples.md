@@ -168,7 +168,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
   <dependencies>
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy</artifactId>
+      <artifactId>groovy-all</artifactId>
       <version>2.5.14</version>
     </dependency>
     <dependency>
@@ -181,6 +181,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
       <groupId>org.spockframework</groupId>
       <artifactId>spock-core</artifactId>
       <version>1.3-groovy-2.5</version>
+      <type>pom</type>
     </dependency>
   </dependencies>
 
@@ -257,8 +258,9 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
   <dependencies>
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy</artifactId>
+      <artifactId>groovy-all</artifactId>
       <version>3.0.9</version>
+      <type>pom</type>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
@@ -499,7 +501,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
     </dependency>
     <dependency>
       <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy</artifactId>
+      <artifactId>groovy-all</artifactId>
       <version>3.0.9</version>
       <type>pom</type>
       <classifier>grooid</classifier>
