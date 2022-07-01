@@ -7,6 +7,7 @@ Welcome to the GMavenPlus wiki!
 * Android instructions can be found [[here|Examples#android-compilation]].
 * Looking for more examples of usage?  Check out the [[Examples]] page.
 * Maven site documentation is [here](http://groovy.github.io/GMavenPlus/index.html).
+* Want a release that isn't yet in Maven Central or a snapshot release? See the [[Repositories]] documentation.
 * Need help?  Ask in our [Google group](https://groups.google.com/forum/#!forum/gmavenplus) or [Slack](https://groovy-community.slack.com/messages/C2SLAV9FY/).
 
 ## More Links
