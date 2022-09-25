@@ -1,6 +1,6 @@
 ## Migrating configurations
 
-The [[Examples]] page has many popular use cases.
+Switching from GMaven requires some changes to your confugration, although the configuration is very similar. The [[Examples]] page has many popular use cases. The most common migrations are documented below.
 
 ### Compiling
 
