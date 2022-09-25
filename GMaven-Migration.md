@@ -45,7 +45,7 @@ For many users, you replace a configuration like this one
     <artifactId>gmaven-plugin</artifactId>
     <version>1.5</version>
     <configuration>
-      <source></source>
+      <source>println 'Hi!'</source>
       <providerSelection>2.0</providerSelection>
     </configuration>
   </plugin>
