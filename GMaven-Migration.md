@@ -34,7 +34,7 @@ For many users, you replace a configuration like this one
 
 With the one documented [[here|Examples#joint-compilation]].
 
-## Runing scripts
+### Runing scripts
 
 For many users, you replace a configuration like this one
 
