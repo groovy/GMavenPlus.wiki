@@ -8,6 +8,11 @@ For many users, you replace a configuration like this one
 
 ```xml
 <project>
+  <properties>
+    <gmaven.version>1.5</gmaven.version>
+    <gmaven.providerVersion>2.0</gmaven.providerVersion>
+    <groovy.version>4.0.6</groovy.version>
+  </properties>
   <build>
     <plugins>
       <plugin>
@@ -16,6 +21,7 @@ For many users, you replace a configuration like this one
         <version>1.5</version>
         <configuration>
           <providerSelection>2.0</providerSelection>
+        </configuration>
         <executions>
           <execution>
             <goals>
@@ -26,6 +32,27 @@ For many users, you replace a configuration like this one
             </goals>
           </execution>
         </executions>
+
+        <!-- some projects might also override the Groovy version with something like below -->
+        <dependencies>
+          <dependency>
+            <groupId>org.codehaus.gmaven.runtime</groupId>
+            <artifactId>gmaven-runtime-2.0</artifactId>
+            <version>1.5</version>
+            <exclusions>
+              <exclusion>
+                <groupId>org.codehaus.groovy</groupId>
+                <artifactId>groovy-all</artifactId>
+              </exclusion>
+            </exclusions>
+          </dependency>
+          <dependency>
+            <groupId>org.codehaus.groovy</groupId>
+            <artifactId>groovy-all</artifactId>
+            <version>${groovy.version}</version>
+            <type>pom</type>
+          </dependency>
+        </dependencies>
       </plugin>
     </plugins>
   </build>
@@ -34,7 +61,7 @@ For many users, you replace a configuration like this one
 
 With the one documented [[here|Examples#joint-compilation]].
 
-### Runing scripts
+### Running scripts
 
 For many users, you replace a configuration like this one
 
