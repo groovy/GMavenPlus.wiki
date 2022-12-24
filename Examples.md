@@ -44,11 +44,10 @@ To compile Groovy code as part of the project compilation when there are no depe
   </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.5.0 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -93,11 +92,10 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
   </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.8.2 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -136,7 +134,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
    </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
+      <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
       <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
       <version>4.0.6</version>
@@ -166,10 +164,9 @@ Spock 1 works with JUnit 4, you can add that to your project like this
 
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <version>2.5.14</version>
-      <type>pom</type>
     </dependency>
     <dependency>
       <groupId>junit</groupId>
@@ -259,14 +256,9 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
 
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <version>4.0.6</version>
-      <!-- use below for Groovy 4 -->
-      <!-- <groupId>org.apache.groovy</groupId> -->
-      <!-- <artifactId>groovy-all</artifactId> -->
-      <!-- <version>4.0.0</version> -->
-      <type>pom</type>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
@@ -368,10 +360,9 @@ You can define properties dynamically in the middle of the maven run so that lat
     <version>2.1.0</version>
     <dependencies>
       <dependency>
-        <groupId>org.codehaus.groovy</groupId>
-        <artifactId>groovy-all</artifactId>
+        <groupId>org.apache.groovy</groupId>
+        <artifactId>groovy</artifactId>
         <version>4.0.6</version>
-        <type>pom</type>
         <scope>runtime</scope>
       </dependency>
     </dependencies>
@@ -441,11 +432,10 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
    </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 2.1.0-beta-1 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -506,10 +496,9 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
       <scope>provided</scope>
     </dependency>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <version>4.0.6</version>
-      <type>pom</type>
       <classifier>grooid</classifier>
     </dependency>
    </dependencies>
@@ -597,11 +586,10 @@ If you have sources that don't have the default extension (.groovy) or are in no
   </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.5.0 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -628,12 +616,11 @@ To generate GroovyDoc for mixed Groovy and Java projects manually, you only need
   </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
       <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -683,12 +670,11 @@ Note that this mojo is not set up to be used in the \<reporting\> section. So yo
   </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
       <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -733,12 +719,11 @@ GMavenPlus can create jar archives and bind them to the project. To do this, you
   </build>
   <dependencies>
     <dependency>
-      <groupId>org.codehaus.groovy</groupId>
-      <artifactId>groovy-all</artifactId>
+      <groupId>org.apache.groovy</groupId>
+      <artifactId>groovy</artifactId>
       <!-- any version of Groovy \>= 1.5.0 (except 1.6 RC 1) should work here -->
       <!-- if stubs are needed, any version of Groovy \>= 1.8.2 should work here -->
       <version>4.0.6</version>
-      <type>pom</type>
     </dependency>
   </dependencies>
 </project>
@@ -808,11 +793,10 @@ Note that if you'd like to separate script dependencies from those of your proje
       </configuration>
       <dependencies>
         <dependency>
-          <groupId>org.codehaus.groovy</groupId>
-          <artifactId>groovy-all</artifactId>
+          <groupId>org.apache.groovy</groupId>
+          <artifactId>groovy</artifactId>
           <!-- any version of Groovy \>= 1.5.0 should work here -->
           <version>4.0.6</version>
-          <type>pom</type>
           <scope>runtime</scope>
         </dependency>
       </dependencies>
@@ -848,11 +832,10 @@ If you're already using GMavenPlus in your project, no additional configuration 
         <version>2.1.0</version>
         <dependencies>
           <dependency>
-            <groupId>org.codehaus.groovy</groupId>
-            <artifactId>groovy-all</artifactId>
+            <groupId>org.apache.groovy</groupId>
+            <artifactId>groovy</artifactId>
             <!-- any version of Groovy \>= 1.5.0 should work here -->
             <version>4.0.6</version>
-            <type>pom</type>
             <scope>runtime</scope>
           </dependency>
         </dependencies>
@@ -884,7 +867,7 @@ If want to be able to use the shell, you'll need to define the version of GMaven
         <version>2.1.0</version>
         <dependencies>
           <dependency>
-            <groupId>org.codehaus.groovy</groupId>
+            <groupId>org.apache.groovy</groupId>
             <artifactId>groovy-all</artifactId>
             <!-- any version of Groovy \>= 1.5.0 should work here -->
             <version>4.0.6</version>
