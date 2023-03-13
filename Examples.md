@@ -833,7 +833,7 @@ If you're already using GMavenPlus in your project, no additional configuration 
         <dependencies>
           <dependency>
             <groupId>org.apache.groovy</groupId>
-            <artifactId>groovy</artifactId>
+            <artifactId>groovy-console</artifactId>
             <!-- any version of Groovy \>= 1.5.0 should work here -->
             <version>4.0.6</version>
             <scope>runtime</scope>
@@ -868,10 +868,9 @@ If want to be able to use the shell, you'll need to define the version of GMaven
         <dependencies>
           <dependency>
             <groupId>org.apache.groovy</groupId>
-            <artifactId>groovy-all</artifactId>
+            <artifactId>groovy-groovysh</artifactId>
             <!-- any version of Groovy \>= 1.5.0 should work here -->
             <version>4.0.6</version>
-            <type>pom</type>
             <scope>runtime</scope>
           </dependency>
           <!-- if you are using a version of Groovy \< 2.2.0-beta-1, you'll need to uncomment below -->
