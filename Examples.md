@@ -28,7 +28,7 @@ To compile Groovy code as part of the project compilation when there are no depe
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -67,7 +67,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -117,7 +117,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -187,7 +187,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -297,7 +297,7 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -357,7 +357,7 @@ You can define properties dynamically in the middle of the maven run so that lat
   <plugin>
     <groupId>org.codehaus.gmavenplus</groupId>
     <artifactId>gmavenplus-plugin</artifactId>
-    <version>2.1.0</version>
+    <version>3.0.0</version>
     <dependencies>
       <dependency>
         <groupId>org.apache.groovy</groupId>
@@ -415,7 +415,7 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -461,7 +461,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
        <executions>
           <execution>
             <goals>
@@ -520,7 +520,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -610,7 +610,7 @@ To generate GroovyDoc for mixed Groovy and Java projects manually, you only need
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
       </plugin>
     </plugins>
   </build>
@@ -653,7 +653,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section. So yo
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <phase>site</phase>
@@ -702,7 +702,7 @@ GMavenPlus can create jar archives and bind them to the project. To do this, you
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <phase>site</phase>
@@ -751,7 +751,7 @@ Note that if you'd like to separate script dependencies from those of your proje
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <executions>
           <execution>
             <id>execute</id>
@@ -829,7 +829,7 @@ If you're already using GMavenPlus in your project, no additional configuration 
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <dependencies>
           <dependency>
             <groupId>org.apache.groovy</groupId>
@@ -864,7 +864,7 @@ If want to be able to use the shell, you'll need to define the version of GMaven
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>2.1.0</version>
+        <version>3.0.0</version>
         <dependencies>
           <dependency>
             <groupId>org.apache.groovy</groupId>
