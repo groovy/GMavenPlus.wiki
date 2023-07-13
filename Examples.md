@@ -108,6 +108,12 @@ To compile both the main and test Groovy and Java sources, simply execute the no
 
 ## InvokeDynamic Compilation
 
+**Groovy 4.x and newer**
+
+Groovy 4.x and later only support the invokedynamic bytecode so this section doesn't apply.
+
+**Groovy 2.x and 3.x** 
+
 To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/technotes/guides/vm/multiple-language-support.html#invokedynamic), you need to include the Groovy jar that [supports it](http://groovy.codehaus.org/InvokeDynamic+support) and set the configuration option. If you only include the Groovy indy jar without setting the configuration option only Groovy's classes will take advantage of invokedynamic, your classes will not. To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
@@ -137,7 +143,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
       <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
-      <version>4.0.6</version>
+      <version>3.0.18</version>
       <classifier>indy</classifier>
     </dependency>
   </dependencies>
