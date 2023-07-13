@@ -110,7 +110,7 @@ To compile both the main and test Groovy and Java sources, simply execute the no
 
 **Groovy 4.x and newer**
 
-Groovy 4.x and later [only support](https://groovy-lang.org/releasenotes/groovy-4.0.html#Groovy4.0-indy-only) the invokedynamic bytecode so this section doesn't apply.
+Groovy 4.x and later [only supports](https://groovy-lang.org/releasenotes/groovy-4.0.html#Groovy4.0-indy-only) the invokedynamic bytecode so this section doesn't apply.
 
 **Groovy 2.x and 3.x** 
 
