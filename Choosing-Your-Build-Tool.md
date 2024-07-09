@@ -29,6 +29,7 @@ The goal of this page is to help a developer understand the differences between 
 **Pros**
 
 * Tighter integration with Maven paradigm than groovyc
+* Supports invokedynamic
 * Has been around longer than GMavenPlus
 * Supports execution of Groovy scripts
 * Allows Groovy configuration options to be passed to the compiler
@@ -41,7 +42,6 @@ The goal of this page is to help a developer understand the differences between 
 
 * No longer maintained
 * Doesn't support Groovy versions newer than 2.0.x
-* Doesn't support invokedynamic
 * Doesn't allow generation of API docs without stubs
 * Doesn't let you specify the version of Groovy to use
 * Doesn't support [configuration scripts](http://groovy-lang.org/dsls.html#compilation-customizers)
