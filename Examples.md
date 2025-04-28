@@ -46,7 +46,7 @@ To compile Groovy code as part of the project compilation when there are no depe
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -93,7 +93,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -141,7 +141,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
       <!-- any indy version of Groovy \>= 2.0.0-beta-3 should work here -->
-      <version>3.0.18</version>
+      <version>3.0.24</version>
       <classifier>indy</classifier>
     </dependency>
   </dependencies>
@@ -170,7 +170,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>2.5.14</version>
+      <version>2.5.23</version>
     </dependency>
     <dependency>
       <groupId>junit</groupId>
@@ -262,7 +262,7 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
     <dependency>
       <groupId>org.junit.jupiter</groupId>
@@ -366,7 +366,7 @@ You can define properties dynamically in the middle of the maven run so that lat
       <dependency>
         <groupId>org.apache.groovy</groupId>
         <artifactId>groovy</artifactId>
-        <version>4.0.15</version>
+        <version>4.0.26</version>
         <scope>runtime</scope>
       </dependency>
     </dependencies>
@@ -438,7 +438,7 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -501,7 +501,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
       <classifier>grooid</classifier>
     </dependency>
    </dependencies>
@@ -591,7 +591,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -620,7 +620,7 @@ To generate GroovyDoc for mixed Groovy and Java projects manually, you only need
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -672,7 +672,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section. So yo
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -719,7 +719,7 @@ GMavenPlus can create jar archives and bind them to the project. To do this, you
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
@@ -791,7 +791,7 @@ Note that if you'd like to separate script dependencies from those of your proje
         <dependency>
           <groupId>org.apache.groovy</groupId>
           <artifactId>groovy</artifactId>
-          <version>4.0.15</version>
+          <version>4.0.26</version>
           <scope>runtime</scope>
         </dependency>
       </dependencies>
@@ -829,7 +829,7 @@ If you're already using GMavenPlus in your project, no additional configuration 
           <dependency>
             <groupId>org.apache.groovy</groupId>
             <artifactId>groovy-console</artifactId>
-            <version>4.0.15</version>
+            <version>4.0.26</version>
             <scope>runtime</scope>
           </dependency>
         </dependencies>
@@ -863,7 +863,7 @@ If want to be able to use the shell, you'll need to define the version of GMaven
           <dependency>
             <groupId>org.apache.groovy</groupId>
             <artifactId>groovy-groovysh</artifactId>
-            <version>4.0.15</version>
+            <version>4.0.26</version>
             <scope>runtime</scope>
           </dependency>
           <!-- if you are using a version of Groovy \< 2.2.0-beta-1, you'll need to uncomment below -->
