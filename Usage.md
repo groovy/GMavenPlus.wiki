@@ -15,7 +15,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <executions>
           <execution>
             <goals>
@@ -67,7 +67,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.1.1</version>
+        <version>4.2.0</version>
         <executions>
           <execution>
             <goals>
