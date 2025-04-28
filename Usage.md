@@ -34,7 +34,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
         <dependency>
           <groupId>org.apache.groovy</groupId>
           <artifactId>groovy</artifactId>
-          <version>4.0.15</version>
+          <version>4.0.26</version>
           <scope>runtime</scope>
         </dependency>
       </dependencies>
@@ -112,7 +112,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>4.0.15</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
