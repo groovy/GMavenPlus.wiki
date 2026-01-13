@@ -15,7 +15,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>5.0.3</version>
+        <version>4.2.0</version>
         <executions>
           <execution>
             <goals>
@@ -34,7 +34,7 @@ You may choose to bind your execution to any phase you wish.  In this example, i
         <dependency>
           <groupId>org.apache.groovy</groupId>
           <artifactId>groovy</artifactId>
-          <version>5.0.3</version>
+          <version>4.0.26</version>
           <scope>runtime</scope>
         </dependency>
       </dependencies>
@@ -67,7 +67,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>5.0.3</version>
+        <version>4.2.0</version>
         <executions>
           <execution>
             <goals>
@@ -86,7 +86,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-compiler-plugin</artifactId>
-        <version>3.14.1</version>
+        <version>3.8.1</version>
       </plugin>
       <plugin>
         <!-- if including source jars, use the no-fork goals
@@ -95,7 +95,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
         <groupId>org.apache.maven.plugins</groupId>
         <artifactId>maven-source-plugin</artifactId>
         <!-- source plugin \> = 2.1 is required to use the no-fork goals -->
-        <version>3.4.0</version>
+        <version>3.2.1</version>
         <executions>
           <execution>
             <id>attach-sources</id>
@@ -112,7 +112,7 @@ The above command will execute both compiler:compile and compiler:testCompile si
     <dependency>
       <groupId>org.apache.groovy</groupId>
       <artifactId>groovy</artifactId>
-      <version>5.0.3</version>
+      <version>4.0.26</version>
     </dependency>
   </dependencies>
 </project>
