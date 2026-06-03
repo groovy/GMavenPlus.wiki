@@ -28,7 +28,7 @@ To compile Groovy code as part of the project compilation when there are no depe
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -66,7 +66,7 @@ To compile projects where you have mixed Java and Groovy (with dependencies betw
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -121,7 +121,7 @@ To take advantage of [invokedynamic](http://docs.oracle.com/javase/7/docs/techno
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -191,7 +191,7 @@ Spock 1 works with JUnit 4, you can add that to your project like this
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -301,7 +301,7 @@ Spock 2 uses JUnit 5, but you can also run JUnit 4 style tests by adding the app
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -361,7 +361,7 @@ You can define properties dynamically in the middle of the maven run so that lat
   <plugin>
     <groupId>org.codehaus.gmavenplus</groupId>
     <artifactId>gmavenplus-plugin</artifactId>
-    <version>4.3.1</version>
+    <version>5.0.0</version>
     <dependencies>
       <dependency>
         <groupId>org.apache.groovy</groupId>
@@ -419,7 +419,7 @@ To compile using a [configuration script](http://groovy-lang.org/dsls.html#compi
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -464,7 +464,7 @@ To compile Groovy for use in Android, you need to include the Groovy jar that su
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
        <executions>
           <execution>
             <goals>
@@ -523,7 +523,7 @@ If you have sources that don't have the default extension (.groovy) or are in no
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <goals>
@@ -612,7 +612,7 @@ To generate GroovyDoc for mixed Groovy and Java projects manually, you only need
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
       </plugin>
     </plugins>
   </build>
@@ -653,7 +653,7 @@ Note that this mojo is not set up to be used in the \<reporting\> section. So yo
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <phase>site</phase>
@@ -700,7 +700,7 @@ GMavenPlus can create jar archives and bind them to the project. To do this, you
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <phase>site</phase>
@@ -747,7 +747,7 @@ Note that if you'd like to separate script dependencies from those of your proje
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <executions>
           <execution>
             <id>execute</id>
@@ -794,6 +794,19 @@ Note that if you'd like to separate script dependencies from those of your proje
           <version>5.0.3</version>
           <scope>runtime</scope>
         </dependency>
+        <!-- Since GMavenPlus 5.0.0, optional dependencies like Ant and Ivy are no longer bundled and must be declared if used -->
+        <dependency>
+          <groupId>org.apache.ant</groupId>
+          <artifactId>ant</artifactId>
+          <version>1.10.15</version>
+          <scope>runtime</scope>
+        </dependency>
+        <dependency>
+          <groupId>org.apache.ivy</groupId>
+          <artifactId>ivy</artifactId>
+          <version>2.5.3</version>
+          <scope>runtime</scope>
+        </dependency>
       </dependencies>
     </plugin>
   </plugins>
@@ -815,7 +828,11 @@ To make this easy to invoke (like above), you may want to add the plugin group t
 
 ## Groovy Console
 
-If you're already using GMavenPlus in your project, no additional configuration is needed. If you're not already using GMavenPlus in your project but want to be able to use the console, you'll need to define the version of GMavenPlus and Groovy. To do this, you should add something similar to the following in your `pom.xml`:
+If you're already using GMavenPlus in your project, no additional configuration is needed. If you're not already using GMavenPlus in your project but want to be able to use the console, you'll need to define the version of GMavenPlus and Groovy. 
+
+Additionally, since GMavenPlus 5.0.0, optional dependencies (like Apache Ant for `AntBuilder` or Apache Ivy for `@Grab`) are no longer bundled by the plugin and must be explicitly provided in your dependencies if your console sessions use them.
+
+To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -824,12 +841,25 @@ If you're already using GMavenPlus in your project, no additional configuration 
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <dependencies>
           <dependency>
             <groupId>org.apache.groovy</groupId>
             <artifactId>groovy-console</artifactId>
             <version>5.0.3</version>
+            <scope>runtime</scope>
+          </dependency>
+          <!-- Optional dependencies (remove if not needed) -->
+          <dependency>
+            <groupId>org.apache.ant</groupId>
+            <artifactId>ant</artifactId>
+            <version>1.10.15</version>
+            <scope>runtime</scope>
+          </dependency>
+          <dependency>
+            <groupId>org.apache.ivy</groupId>
+            <artifactId>ivy</artifactId>
+            <version>2.5.3</version>
             <scope>runtime</scope>
           </dependency>
         </dependencies>
@@ -845,11 +875,15 @@ To launch a Groovy console bound to the current project, simply execute GMavenPl
 
 Or you can start a console without having GMavenPlus in your project, as long as you have a dependency on Groovy in your project by running the complete path to the goal:
 
-`mvn org.codehaus.gmavenplus:gmavenplus-plugin:4.3.1:console`
+`mvn org.codehaus.gmavenplus:gmavenplus-plugin:5.0.0:console`
 
 ## Groovy Shell
 
-If want to be able to use the shell, you'll need to define the version of GMavenPlus, Groovy, and JLine. To do this, you should add something similar to the following in your `pom.xml`:
+If you want to be able to use the shell, you'll need to define the version of GMavenPlus and Groovy.
+
+Additionally, since GMavenPlus 5.0.0, optional dependencies (such as JLine, JAnsi, Apache Ant, and Apache Ivy) are no longer bundled. You must explicitly declare the terminal dependencies required for your Groovy version to enable advanced shell features and terminal colors, along with Ant or Ivy if your shell sessions require them.
+
+To do this, you should add something similar to the following in your `pom.xml`:
 
 ```xml
 <project>
@@ -858,7 +892,7 @@ If want to be able to use the shell, you'll need to define the version of GMaven
       <plugin>
         <groupId>org.codehaus.gmavenplus</groupId>
         <artifactId>gmavenplus-plugin</artifactId>
-        <version>4.3.1</version>
+        <version>5.0.0</version>
         <dependencies>
           <dependency>
             <groupId>org.apache.groovy</groupId>
@@ -866,13 +900,45 @@ If want to be able to use the shell, you'll need to define the version of GMaven
             <version>5.0.3</version>
             <scope>runtime</scope>
           </dependency>
-          <!-- if you are using a version of Groovy \< 2.2.0-beta-1, you'll need to uncomment below -->
-          <!--<dependency>-->
-            <!--<groupId>jline</groupId>-->
-            <!--<artifactId>jline</artifactId>-->
-            <!--<version>1.0</version>-->
-            <!--<scope>runtime</scope>-->
-          <!--</dependency>-->
+          <!-- Terminal dependencies (choose based on your Groovy version) -->
+          <!-- For Groovy >= 5.0.0-beta-2 (uses JLine 3): JLine 3 is transitively included by groovy-groovysh -->
+          <!-- For Groovy >= 2.2.0-beta-1 and < 5.0.0-alpha-1 (uses JLine 2): uncomment below -->
+          <!--
+          <dependency>
+            <groupId>jline</groupId>
+            <artifactId>jline</artifactId>
+            <version>2.14.6</version>
+            <scope>runtime</scope>
+          </dependency>
+          <dependency>
+            <groupId>org.fusesource.jansi</groupId>
+            <artifactId>jansi</artifactId>
+            <version>1.18</version>
+            <scope>runtime</scope>
+          </dependency>
+          -->
+          <!-- For Groovy < 2.2.0-beta-1 (uses JLine 1): uncomment below -->
+          <!--
+          <dependency>
+            <groupId>jline</groupId>
+            <artifactId>jline</artifactId>
+            <version>1.0</version>
+            <scope>runtime</scope>
+          </dependency>
+          -->
+          <!-- Optional dependencies (Ant for AntBuilder, Ivy for @Grab in the shell) -->
+          <dependency>
+            <groupId>org.apache.ant</groupId>
+            <artifactId>ant</artifactId>
+            <version>1.10.15</version>
+            <scope>runtime</scope>
+          </dependency>
+          <dependency>
+            <groupId>org.apache.ivy</groupId>
+            <artifactId>ivy</artifactId>
+            <version>2.5.3</version>
+            <scope>runtime</scope>
+          </dependency>
         </dependencies>
       </plugin>
     </plugins>
